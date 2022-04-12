@@ -1,21 +1,23 @@
 **Dokumentation**
+***
+
 _**4.4.2022**_
 * Brainstorming, Sammeln von Ideen fürs Setting:
-* 80er-Jahre-Disco-Setting (Disco-Clubs als Dungeon)
-* Steampunk-Setting (Luftschiffe als Dungeons)
-* Krankheiten-Setting (man spielt einen Virus & menschliche Körper wären Dungeon)
-* Fisch-Setting (Korallenriffe als Dungeon)
-* Maus-Setting (Haus als Dungeon)
-* Tier-Setting allgemein
-* Musik-Setting (Musiker, der Konzerthallen rockt)
-* Art-Setting (Galerie mit Bildern als Dungeon wie bei Mario 64)
-* Himmel-Hölle-Setting
-* Reallife-Setting (Städte sind Dungeons)
-* Ägypten-Setting (Gräber & Grabkammern als Dungeons)
-* Ameisen-/Termiten-Setting
-* Cyberpunk-Setting
+* > 80er-Jahre-Disco-Setting (Disco-Clubs als Dungeon)
+* >Steampunk-Setting (Luftschiffe als Dungeons)
+* >Krankheiten-Setting (man spielt einen Virus & menschliche Körper wären Dungeon)
+* >Fisch-Setting (Korallenriffe als Dungeon)
+* >Maus-Setting (Haus als Dungeon)
+* >Tier-Setting allgemein
+* >Musik-Setting (Musiker, der Konzerthallen rockt)
+* >Art-Setting (Galerie mit Bildern als Dungeon wie bei Mario 64)
+* >Himmel-Hölle-Setting
+* >Reallife-Setting (Städte sind Dungeons)
+* >Ägypten-Setting (Gräber & Grabkammern als Dungeons)
+* >Ameisen-/Termiten-Setting
+* >Cyberpunk-Setting
 * Aufgabe für nächstes Meeting:
-* Sammeln weiterer Ideen
+* >Sammeln weiterer Ideen
 
 _**5.4.2022**_
 * Festlegen von Protokollanten:
