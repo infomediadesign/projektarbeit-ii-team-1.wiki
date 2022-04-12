@@ -1,6 +1,6 @@
 **Dokumentation**
 _**4.4.2022**_
--	Brainstorming, Sammeln von Ideen fürs Setting:
+* Brainstorming, Sammeln von Ideen fürs Setting:
 * 80er-Jahre-Disco-Setting (Disco-Clubs als Dungeon)
 * Steampunk-Setting (Luftschiffe als Dungeons)
 * Krankheiten-Setting (man spielt einen Virus & menschliche Körper wären Dungeon)
@@ -14,41 +14,41 @@ _**4.4.2022**_
 * Ägypten-Setting (Gräber & Grabkammern als Dungeons)
 * Ameisen-/Termiten-Setting
 * Cyberpunk-Setting
--	Aufgabe für nächstes Meeting:
+* Aufgabe für nächstes Meeting:
 * Sammeln weiterer Ideen
 
 _**5.4.2022**_
--	Festlegen von Protokollanten:
+* Festlegen von Protokollanten:
 * Lena & Sefer
--	 Rollenverteilung:
+* Rollenverteilung:
 * Marko: Projektmanager, Artist, Designer
 * Leah: (Lead-) Artist
 * Lena: Programmer, Artist
 * Sefer: Lead Programmer
 * Max: Programmer
--	Präsentieren weiterer Ideen fürs Setting + Diskussion
--	Abstimmung & Einigung auf 2 Settings:
+* Präsentieren weiterer Ideen fürs Setting + Diskussion
+* Abstimmung & Einigung auf 2 Settings:
 * Ägypten
 * Cyberpunk/80s-Disco
--	Aufgabe für nächstes Meeting:
+* Aufgabe für nächstes Meeting:
 * Ausbau der Ideen & Erstellen von Moodboards für Settings
--	Erstellen des Teams auf GitHub
+* Erstellen des Teams auf GitHub
 
 _**7.4.2022**_
--	Ziel des Meetings:
+* Ziel des Meetings:
 * Festlegen des Settings
--	Alle präsentieren ihre Ideen zu den Settings
--	Abstimmung & Einigung auf das Setting:
+* Alle präsentieren ihre Ideen zu den Settings
+* Abstimmung & Einigung auf das Setting:
 * Cyberpunk/80er-Disco (4:1 gegen Ägypten)
--	Marko präsentiert einige Game-Inspirationen über YouTube
--	Aufgaben für nächstes Meeting:
+* Marko präsentiert einige Game-Inspirationen über YouTube
+* Aufgaben für nächstes Meeting:
 * Nachfragen, was die Begrenzungen für das Game sind
 * Devs: Ideen für Gegner, Waffen & Rüstung, Narrative, Level, etc. sammeln
 * Artists: Erstellen von Farbpaletten + Sammeln genereller Ideen
 
 **_11.4.2022_**
--	Marko stellt seine Narrativ-Idee vor
--	Lena stellt verschiedene Ideen zu Waffen, Rüstung, Club-Themes, etc. vor
+* Marko stellt seine Narrativ-Idee vor
+* Lena stellt verschiedene Ideen zu Waffen, Rüstung, Club-Themes, etc. vor
 * Themed Bars (Western, typisch 80s, Oktoberfest, Future, etc.)
 * alles in einem Gebäude, aber auf verschiedenen Etagen
 * Waffen:
@@ -60,5 +60,5 @@ _**7.4.2022**_
 * Marko & Leah stellen ihre Farbpaletten vor
 * Sammlung weiterer Ideen ( siehe Marko’s Notizen)
 * Durchgehen, was im Elevator-Pitch drin sein muss
--	Aufgabe für nächstes Meeting:
+* Aufgabe für nächstes Meeting:
 * Jeder sammelt Videospiele, Filme usw., als Inspiration für das Spiel, welche dann für das Vision Statement verwendet werden könnten
