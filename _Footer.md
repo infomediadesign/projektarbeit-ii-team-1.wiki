@@ -4,7 +4,7 @@
 _**4.4.2022**_
 * Brainstorming, Sammeln von Ideen fürs Setting:
 * > 80er-Jahre-Disco-Setting (Disco-Clubs als Dungeon)
-    Steampunk-Setting (Luftschiffe als Dungeons)
+  >Steampunk-Setting (Luftschiffe als Dungeons)
 * >Krankheiten-Setting (man spielt einen Virus & menschliche Körper wären Dungeon)
 * >Fisch-Setting (Korallenriffe als Dungeon)
 * >Maus-Setting (Haus als Dungeon)
