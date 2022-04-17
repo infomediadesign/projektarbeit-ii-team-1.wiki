@@ -8,3 +8,7 @@
 
 [Ideen Cyberpunkt Setting.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8502285/Ideen.Cyberpunkt.Setting.docx)
 
+[Definierte Ziele.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8502308/Definierte.Ziele.docx)
+
+
+
