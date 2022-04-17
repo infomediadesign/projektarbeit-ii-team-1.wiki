@@ -3,4 +3,6 @@
 [Terminplan.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8473174/Terminplan.xlsx)
 
 [Zentrale Ressource Projektarbeit 2 – Kopie.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8502272/Zentrale.Ressource.Projektarbeit.2.Kopie.pdf)
+[Vision Statemant.txt](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8502284/Vision.Statemant.txt)
+[Ideen Cyberpunkt Setting.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8502285/Ideen.Cyberpunkt.Setting.docx)
 
