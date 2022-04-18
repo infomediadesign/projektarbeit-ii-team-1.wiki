@@ -11,4 +11,6 @@
 [Definierte Ziele.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8502308/Definierte.Ziele.docx)
 
 
+[Core Gameplay Cycle.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8505063/Core.Gameplay.Cycle.pdf)
+
 
