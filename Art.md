@@ -1,6 +1,7 @@
-[Art Style Entscheidungen.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8521582/Art.Style.Entscheidungen.docx)
-
-[Farbpaletten.pptx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8521584/Farbpaletten.pptx)
+### Art Style Entscheidungen
+* [Art Style Entscheidungen.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8521582/Art.Style.Entscheidungen.docx)
+### potenzielle Farbpaletten
+* [Farbpaletten.pptx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8521584/Farbpaletten.pptx)
 
 ***
 
