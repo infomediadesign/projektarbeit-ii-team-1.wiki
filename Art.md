@@ -9,14 +9,12 @@
 
 ***
 
-***
 
 * ### mögliche Charakter Perspektiven 
 ![Pixel Art Perspektiven](https://user-images.githubusercontent.com/100348179/164234311-ffe3bcbb-c3b0-4352-8cc5-5a49b5e0112f.jpg)
 
 ***
 
-***
 
 * ### Hintergrund Szenerie Beispiel
 ![Szenerie Beispiel](https://user-images.githubusercontent.com/100348179/164234322-9e6ee15e-da31-4342-b775-dcd6fd982045.gif)
