@@ -5,11 +5,17 @@
 Projekt Management:
 * Marko Lapadatovic
 
+***
+
 Lead Programmer:
 * Sefer Tokdilli 
 
+***
+
 Artist:
 * Leah Berner
+
+***
 
 Programmer:
 * Maximilian Röck
