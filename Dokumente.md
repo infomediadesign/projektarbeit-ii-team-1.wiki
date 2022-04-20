@@ -13,4 +13,7 @@
 
 [Core Gameplay Cycle.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8505063/Core.Gameplay.Cycle.pdf)
 
+[Projektstrukturplan.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8521536/Projektstrukturplan.pdf)
+
+
 
