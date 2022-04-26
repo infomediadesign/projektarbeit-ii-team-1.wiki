@@ -1,11 +1,11 @@
 ## Selektierte Ideen nach Brainstorming
 
-### Ägypten ### Setting
-### Setting:###  Archäologe mit ägyptischen Wurzeln findet alten Eingang zu einer Grabstätte, durch betreten wird Fluch ausgelöst (ewiges durchstreifen der Grabkammern bis der Boss gelegt wurde)
-### Waffen:###  Streitkolben, Streitaxt, Chepesch, Pfeil und Bogen, Wurfspeer, Steinschleuder sowie Hellebarden
-### Gegner:###  große Skarabäen, Mumien, Schakale, Sphinx, Schlangen, Skorpione
-### Fähigkeiten/Skills:###  Stat-Upgrades für Waffen, andere Angriffe, Kombos, größeres Inventar, Segen der Götter
-### Loot:###  Grabbeigaben (Schmuck, Vasen, Schalen, Dekoration, Heilungen)
+### Ägypten Setting
+### Setting: Archäologe mit ägyptischen Wurzeln findet alten Eingang zu einer Grabstätte, durch betreten wird Fluch ausgelöst (ewiges durchstreifen der Grabkammern bis der Boss gelegt wurde)
+### Waffen: Streitkolben, Streitaxt, Chepesch, Pfeil und Bogen, Wurfspeer, Steinschleuder sowie Hellebarden
+### Gegner:  große Skarabäen, Mumien, Schakale, Sphinx, Schlangen, Skorpione
+### Fähigkeiten/Skills:  Stat-Upgrades für Waffen, andere Angriffe, Kombos, größeres Inventar, Segen der Götter
+### Loot: Grabbeigaben (Schmuck, Vasen, Schalen, Dekoration, Heilungen)
 
 ## Cyberpunk/80er Disco Setting
 Setting: Undercover Polizist der versucht Untergrund Organisation auszuschalten und jedes Mal in einen neuen Körper übertragen wird wenn er stirbt (Altered Carbon)
