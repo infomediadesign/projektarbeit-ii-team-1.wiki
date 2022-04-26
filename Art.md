@@ -1,9 +1,11 @@
 ### Art Style Entscheidungen
 ## Perspektiven:
-* normaler Stand
+* normaler Stand  
+
 ![Bild1](https://user-images.githubusercontent.com/100348179/165277777-b92226ca-2d29-4c77-9a51-bd3769ce7238.jpg)
 
-* Indoor Perspektive
+* Indoor Perspektive  
+
 
 ![Indoor Perspektive](https://user-images.githubusercontent.com/100348179/164234291-b2065c5b-5b04-4194-8346-453e098312ea.JPG)
 
