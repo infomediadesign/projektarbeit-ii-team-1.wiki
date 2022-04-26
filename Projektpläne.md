@@ -20,9 +20,15 @@
 
 [Terminplan.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8521653/Terminplan.pdf)
 
-* ### Projektteilzielplan
-[Projektteilzielplan.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8521666/Projektteilzielplan.pdf)
+* ### Projektteilzielplan  
+![Projektzielplan1](https://user-images.githubusercontent.com/100348179/165281130-66fe30a5-2c7a-498e-bf4b-0ad4264de750.PNG)  
+
+![Projektzielplan2](https://user-images.githubusercontent.com/100348179/165281147-f83d229c-6f5d-4cb1-b95f-57a1035e85ea.PNG)  
+
+![Projektzielplan3](https://user-images.githubusercontent.com/100348179/165281171-55e44bb6-ef45-4dfd-b4b4-d67658a5490e.PNG)
+
 
 * ### Projektstrukturplan
-[Projektstrukturplan.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8521668/Projektstrukturplan.pdf)
+
+![Projektstrukturplan](https://user-images.githubusercontent.com/100348179/165281300-ad058348-8808-47db-b8c0-d6391d861d8c.PNG)
 
