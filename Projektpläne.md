@@ -1,4 +1,3 @@
-* ### Ziele
 ## Definierte Ziele 
 -	Verschiedenen Ebenen (Floors)  
 -	Verschiedene Collectibles  
