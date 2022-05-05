@@ -2,10 +2,9 @@
 ## Perspektiven:
 * normaler Stand  
 
-![Bild1](https://user-images.githubusercontent.com/100348179/165277777-b92226ca-2d29-4c77-9a51-bd3769ce7238.jpg)
+![Dude in Orange Top Down](https://user-images.githubusercontent.com/100348179/166925699-85406241-dc5d-4efb-ba08-a2767d39bf57.png)
 
 * Indoor Perspektive  
-
 
 ![Indoor Perspektive](https://user-images.githubusercontent.com/100348179/164234291-b2065c5b-5b04-4194-8346-453e098312ea.JPG)
 
@@ -31,8 +30,9 @@
 
 ***
 
-* ### Hintergrund Szenerie (Beispiel)
-![Szenerie Beispiel](https://user-images.githubusercontent.com/100348179/164234322-9e6ee15e-da31-4342-b775-dcd6fd982045.gif)
+* ### Hintergrund Szenerie (Skizze)
+
+![Angangsszene](https://user-images.githubusercontent.com/100348179/166925846-4c702d2c-122f-4d1d-94b1-0cc468913123.png)
 
 ***
 
