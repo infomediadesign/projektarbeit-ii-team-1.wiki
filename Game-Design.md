@@ -9,7 +9,8 @@ Ein Binding of Isaac ähnlicher Roguelike Dungeon Crawler in Pixel Art Grafik mi
 ***
 
 * ### potenzielles UI Design
-![UI Design Start](https://user-images.githubusercontent.com/100348179/165276871-88d1c796-cd31-41bc-90a8-856a17ec958f.PNG)
+
+![Start Screen](https://user-images.githubusercontent.com/100348179/166935256-436ced79-f753-4f4e-9b53-b2062f498452.PNG)
 
 ![UI Design Settings](https://user-images.githubusercontent.com/100348179/165276964-c5a7b4d7-42f0-407a-a28b-56dbbef01a3b.PNG)
 
