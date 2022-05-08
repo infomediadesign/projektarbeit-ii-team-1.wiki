@@ -7,14 +7,14 @@
 
 ## Steuerung:
 - Laufen: **WASD-/Pfeiltastensteuerung** (beides soll möglich sein)
-- Interaktionstaste/Dialoge skippen: **e**
-- Inventartaste: **i**
-- Menütaste: **esc**
-- Skilltree: **c**
-- Bestätigen im Menü: **enter**
+- Interaktionstaste/Dialoge skippen: **E**
+- Inventartaste: **I**
+- Menütaste: **Esc**
+- Skilltree: **C**
+- Bestätigen im Menü: **Enter**
 - Kampfsystem: **WASD-/Pfeiltaste** zum Auswählen der Attacken; **E-Taste** zum Bestätigen der Auswahl
-- Eventuell Taste zum Sprinten (eventuell Extra-Skill): **shift**
-- Eventuell Ducken: **strg**
+- Eventuell Taste zum Sprinten (eventuell Extra-Skill): **Shift**
+- Eventuell Ducken: **Strg**
 - Keine Mauseingabe (optional im Spielmenü)
 
 # Wichtige Links:
