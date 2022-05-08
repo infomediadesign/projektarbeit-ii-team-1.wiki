@@ -6,6 +6,8 @@
 
 ![Player](https://user-images.githubusercontent.com/100348179/167305824-85fff4b8-4574-428e-bf6b-fd346c99e688.png)
 
+***
+
 ### Dude in Orange
 
 ![Dude in Orange Spritesheet](https://user-images.githubusercontent.com/100348179/167305406-614180b2-a558-44f6-abbf-48f83a6b7253.png)
@@ -17,6 +19,8 @@
 
 ![Dude in Orange Farbpalette](https://user-images.githubusercontent.com/100348179/167305512-9e89029d-7010-46ed-a693-20e6506bc517.PNG)
 
+***
+
 ### Lady in Yellow Walk Animation
 
 ![LiY vorne_Animation](https://user-images.githubusercontent.com/100348179/167305620-37381634-255c-48dd-b438-92e4d2eb9ee7.gif)
@@ -25,12 +29,15 @@
 
 ![Lady in Yellow Farbpalette](https://user-images.githubusercontent.com/100348179/167305739-ec346de9-f0f4-4240-8206-461e04f82b3a.PNG)
 
+***
 
 ##  NPCs
 
 ### Skizze
 
 ![Türsteher + Mafiaboss](https://user-images.githubusercontent.com/100348179/167305652-15caa626-7c5d-4f6a-9100-dd2d0e6aa3a0.JPG)
+
+***
 
 ###  gepixelt 32x32
 
@@ -44,11 +51,15 @@
 
 ![NPC_1](https://user-images.githubusercontent.com/100348179/167305675-ed25fa03-76df-43b1-af3c-c7f6627b8416.png)
 
+***
+
 ## Angangslevel
 
 ### Skizze
 
 ![Angangsszene](https://user-images.githubusercontent.com/100348179/167305762-e3bb60fb-6a31-4677-81a7-f83157679b56.png)
+
+***
 
 ### gepixelt 128x64
 
@@ -57,6 +68,34 @@
 ### gepixelt 508x380
 
 ![Anfangsszene pixel besser](https://user-images.githubusercontent.com/100348179/167305850-7c53cee2-4a39-491c-9d7e-75e9222727ef.png)
+
+***
+
+## Items
+
+### Skizzen
+
+![Bomb_1](https://user-images.githubusercontent.com/100348179/167306299-210b776d-af46-4b4a-a054-8477cef47fd7.JPG)
+
+![Gun_1](https://user-images.githubusercontent.com/100348179/167306303-c270fd65-838f-4bb0-ac90-6c7e21ba2e45.JPG)
+
+![Gun_2](https://user-images.githubusercontent.com/100348179/167306304-e9d62824-0170-400e-97d9-9dcabc755774.JPG)
+
+![Gun_3](https://user-images.githubusercontent.com/100348179/167306305-77784ab8-b28b-4759-a895-8c5c6855f6d5.JPG)
+
+![Gun_4](https://user-images.githubusercontent.com/100348179/167306310-c1ff9ef9-1522-405f-919c-88bfe9713b59.JPG)
+
+***
+
+## gepixelt 64x64
+
+![Discobombe](https://user-images.githubusercontent.com/100348179/167306323-8765e364-ffeb-4752-9106-b8d8090df17d.png)
+
+![Gun01](https://user-images.githubusercontent.com/100348179/167306326-e925f24a-48e1-4826-88e0-f358848307b9.png)
+
+![Kronkorken](https://user-images.githubusercontent.com/100348179/167306330-2a6b76b9-d7d4-4175-825b-b24075d8420a.png)
+
+***
 
 
 ##  potenzielle Indoor Perspektive  
