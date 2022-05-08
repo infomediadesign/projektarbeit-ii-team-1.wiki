@@ -1,4 +1,4 @@
-[Dokumentation (Developer).docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8647421/Dokumentation.Developer.docx)
+[Dokumentation (Developer).docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8647421/Dokumentation.Developer.docx) (für Meetings; Stand: 8.5.2022)
 
 # Festgelegte Daten:
 
