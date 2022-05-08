@@ -1,1 +1,2 @@
-[Dokumentation.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8550332/Dokumentation.docx)(Stand:24.04.2022)
+[Dokumentation_080522.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8647502/Dokumentation_080522.docx)
+
