@@ -12,36 +12,38 @@
 
 ![Dude in Orange Farbpalette](https://user-images.githubusercontent.com/100348179/167305512-9e89029d-7010-46ed-a693-20e6506bc517.PNG)
 
+### Lady in Yellow Walk Animation
+
+![LiY vorne_Animation](https://user-images.githubusercontent.com/100348179/167305620-37381634-255c-48dd-b438-92e4d2eb9ee7.gif)
+
+### NPCs
+
+## Skizze
+
+![Türsteher + Mafiaboss](https://user-images.githubusercontent.com/100348179/167305652-15caa626-7c5d-4f6a-9100-dd2d0e6aa3a0.JPG)
+
+## gepixelt
+
+![Türsteher02_neu](https://user-images.githubusercontent.com/100348179/167305664-05b2825e-3fac-4840-9271-e3bf3c0393be.png)
+
+![Türsteher01_neu](https://user-images.githubusercontent.com/100348179/167305667-22b060f2-cfb6-4934-b6a1-86ea387e3291.png)
+
+![Mafiaboss_neu](https://user-images.githubusercontent.com/100348179/167305670-c7adf78d-da1f-4310-b767-6515e716c96e.png)
+
+![NPC_2](https://user-images.githubusercontent.com/100348179/167305672-2dd3310b-4cba-40c2-9f49-ea20948de521.png)
+
+![NPC_1](https://user-images.githubusercontent.com/100348179/167305675-ed25fa03-76df-43b1-af3c-c7f6627b8416.png)
+
 
 ### potenzielle Indoor Perspektive  
 
 ![Indoor Perspektive](https://user-images.githubusercontent.com/100348179/164234291-b2065c5b-5b04-4194-8346-453e098312ea.JPG)
 
-### potenzielle Farbpaletten  
+ 
 
-![Palette1](https://user-images.githubusercontent.com/100348179/165278709-a5b16872-d4c8-4512-9d04-f10586e3be20.jpg)  
-
-![Palette2](https://user-images.githubusercontent.com/100348179/165278727-95fe15ab-8ca0-402c-afdd-71f55ebbc4cd.jpg)  
-
-![Palette3](https://user-images.githubusercontent.com/100348179/165278791-5f67c6b7-9d8a-4842-b6e9-5339dbb8ec6a.jpg)  
-
-![Palette4](https://user-images.githubusercontent.com/100348179/165278813-7d428cf2-46cb-4b01-884a-5deb9de3d708.jpg)  
-
-![Palette5](https://user-images.githubusercontent.com/100348179/165278839-ca1f2e73-3990-4c86-b329-d32bb7a20ab3.jpg)  
-
-![Palette6](https://user-images.githubusercontent.com/100348179/165278861-63dbbd41-8574-4996-b8e6-10fef2f48db8.jpg)  
-
-![Palette7](https://user-images.githubusercontent.com/100348179/165278881-c41a8cf6-98b4-4559-b14c-7e91bef7de8f.jpg)  
-
-![Palette8](https://user-images.githubusercontent.com/100348179/165278906-f0ba3f63-4ac8-4cf6-bd05-2d0c2a83c884.jpg)  
+ 
 
 
 
-***
 
-* ### Hintergrund Szenerie (Skizze)
-
-![Angangsszene](https://user-images.githubusercontent.com/100348179/166925846-4c702d2c-122f-4d1d-94b1-0cc468913123.png)
-
-***
 
