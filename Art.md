@@ -1,3 +1,6 @@
+# Dokumentation (08.05.2022)
+[Dokumentation (Art).docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8647430/Dokumentation.Art.docx)
+
 # Art Style 
 
 ## Dokumentation (08.05.2022)
