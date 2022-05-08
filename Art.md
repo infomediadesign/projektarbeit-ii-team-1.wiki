@@ -1,6 +1,11 @@
 # Art Style 
 
 ## Hauptcharakter
+
+## Skizzen
+
+![Player](https://user-images.githubusercontent.com/100348179/167305824-85fff4b8-4574-428e-bf6b-fd346c99e688.png)
+
 ### Dude in Orange
 
 ![Dude in Orange Spritesheet](https://user-images.githubusercontent.com/100348179/167305406-614180b2-a558-44f6-abbf-48f83a6b7253.png)
@@ -15,6 +20,11 @@
 ### Lady in Yellow Walk Animation
 
 ![LiY vorne_Animation](https://user-images.githubusercontent.com/100348179/167305620-37381634-255c-48dd-b438-92e4d2eb9ee7.gif)
+
+### Lady in Yellow mit Augmentation Farbpalette
+
+![Lady in Yellow Farbpalette](https://user-images.githubusercontent.com/100348179/167305739-ec346de9-f0f4-4240-8206-461e04f82b3a.PNG)
+
 
 ### NPCs
 
@@ -33,6 +43,20 @@
 ![NPC_2](https://user-images.githubusercontent.com/100348179/167305672-2dd3310b-4cba-40c2-9f49-ea20948de521.png)
 
 ![NPC_1](https://user-images.githubusercontent.com/100348179/167305675-ed25fa03-76df-43b1-af3c-c7f6627b8416.png)
+
+### Angangslevel
+
+## Skizze
+
+![Angangsszene](https://user-images.githubusercontent.com/100348179/167305762-e3bb60fb-6a31-4677-81a7-f83157679b56.png)
+
+## gepixelt 128x64
+
+![Anfangsszene pixel](https://user-images.githubusercontent.com/100348179/167305775-81a017cb-ec43-4e5b-ae87-2c7db92776e2.png)
+
+## gepixelt 508x380
+
+![Anfangsszene pixel besser](https://user-images.githubusercontent.com/100348179/167305850-7c53cee2-4a39-491c-9d7e-75e9222727ef.png)
 
 
 ### potenzielle Indoor Perspektive  
