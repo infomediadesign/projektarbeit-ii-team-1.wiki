@@ -20,11 +20,11 @@
 
 # Wichtige Links:
 
-- ClLion
+- ClLion:
 https://www.jetbrains.com/clion/download/#section=windows
-- Visual Studio 2022
+- Visual Studio 2022:
 https://visualstudio.microsoft.com/de/downloads/
-- Github
+- Github:
 https://desktop.github.com/
-- Raylib
+- Raylib:
 https://github.com/chfhhd/raylibstarter
