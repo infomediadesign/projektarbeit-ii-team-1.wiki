@@ -32,7 +32,7 @@
 
 ![Türsteher + Mafiaboss](https://user-images.githubusercontent.com/100348179/167305652-15caa626-7c5d-4f6a-9100-dd2d0e6aa3a0.JPG)
 
-###  gepixelt
+###  gepixelt 32x32
 
 ![Türsteher02_neu](https://user-images.githubusercontent.com/100348179/167305664-05b2825e-3fac-4840-9271-e3bf3c0393be.png)
 
