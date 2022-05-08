@@ -96,7 +96,7 @@
 
 ***
 
-## gepixelt 64x64
+### gepixelt 64x64
 
 ![Discobombe](https://user-images.githubusercontent.com/100348179/167306323-8765e364-ffeb-4752-9106-b8d8090df17d.png)
 
