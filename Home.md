@@ -21,3 +21,15 @@
 * Maximilian Röck
 * Lena White 
 
+# Meeting Termine
+## großes Team Meeting
+* Montags
+
+## SCRUM Team Meeting
+* Mittwochs
+
+## SCRUM Meeting Art
+* flexibel
+
+## SCRUM Meeting Dev
+* flexibel
