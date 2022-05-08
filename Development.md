@@ -1,9 +1,9 @@
 # Festgelegte Daten:
 
-* ## Bildschirmgröße/-auflösung auf: 
+## Bildschirmgröße/-auflösung auf: 
 - FullScreen (1920x1080) 16:9
 
-* ## Steuerung:
+## Steuerung:
 - Laufen: **WASD-/Pfeiltastensteuerung** (beides soll möglich sein)
 - Interaktionstaste/Dialoge skippen: **e**
 - Inventartaste: **i**
