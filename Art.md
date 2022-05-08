@@ -1,7 +1,7 @@
 ### Art Style 
 
-*  Hauptcharakter
-# Dude in Orange
+# Hauptcharakter
+### Dude in Orange
 
 ![Dude in Orange Spritesheet](https://user-images.githubusercontent.com/100348179/167305406-614180b2-a558-44f6-abbf-48f83a6b7253.png)
 
