@@ -5,10 +5,15 @@
 
 ![Dude in Orange Spritesheet](https://user-images.githubusercontent.com/100348179/167305406-614180b2-a558-44f6-abbf-48f83a6b7253.png)
 
+### Dude in Orange mit Augmentationen
+![Dude in Orange](https://user-images.githubusercontent.com/100348179/167305454-6d24835a-3c06-4e58-92c1-32fecbd4c83b.png)
 
-![Dude in Orange Top Down](https://user-images.githubusercontent.com/100348179/166925699-85406241-dc5d-4efb-ba08-a2767d39bf57.png)
+### Dude in Orange Farbpalette
 
-* Indoor Perspektive  
+![Dude in Orange Farbpalette](https://user-images.githubusercontent.com/100348179/167305512-9e89029d-7010-46ed-a693-20e6506bc517.PNG)
+
+
+### potenzielle Indoor Perspektive  
 
 ![Indoor Perspektive](https://user-images.githubusercontent.com/100348179/164234291-b2065c5b-5b04-4194-8346-453e098312ea.JPG)
 
