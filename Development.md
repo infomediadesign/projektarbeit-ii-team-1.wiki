@@ -1,6 +1,6 @@
 # Festgelegte Daten:
 
-## Bildschirmgröße/-auflösung auf: 
+## Bildschirmgröße/-auflösung: 
 - FullScreen (1920x1080) 16:9
 
 ## Steuerung:
@@ -10,7 +10,7 @@
 - Menütaste: **esc**
 - Skilltree: **c**
 - Bestätigen im Menü: **enter**
-- Kampfsystem: ** WASD-/Pfeiltaste** zum Auswählen der Attacken; **E-Taste** zum Bestätigen der Auswahl
+- Kampfsystem: **WASD-/Pfeiltaste** zum Auswählen der Attacken; **E-Taste** zum Bestätigen der Auswahl
 - Eventuell Taste zum Sprinten (eventuell Extra-Skill): **shift**
 - Eventuell Ducken: **strg**
 - Keine Mauseingabe (optional im Spielmenü)
