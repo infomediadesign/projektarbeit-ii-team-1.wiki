@@ -1,6 +1,10 @@
-### Art Style Entscheidungen
-## Perspektiven:
-* normaler Stand  
+### Art Style 
+
+*  Hauptcharakter
+# Dude in Orange
+
+![Dude in Orange Spritesheet](https://user-images.githubusercontent.com/100348179/167305406-614180b2-a558-44f6-abbf-48f83a6b7253.png)
+
 
 ![Dude in Orange Top Down](https://user-images.githubusercontent.com/100348179/166925699-85406241-dc5d-4efb-ba08-a2767d39bf57.png)
 
