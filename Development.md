@@ -18,5 +18,12 @@
 - Keine Mauseingabe (optional im Spielmenü)
 
 # Wichtige Links:
-[Wichtige_Links_080522.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8647407/Wichtige_Links_080522.docx)
 
+ClLion
+https://www.jetbrains.com/clion/download/#section=windows
+Visual Studio 2022
+https://visualstudio.microsoft.com/de/downloads/
+Github
+https://desktop.github.com/
+Raylib
+https://github.com/chfhhd/raylibstarter
