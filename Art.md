@@ -2,7 +2,7 @@
 
 ## Hauptcharakter
 
-## Skizzen
+###Skizzen
 
 ![Player](https://user-images.githubusercontent.com/100348179/167305824-85fff4b8-4574-428e-bf6b-fd346c99e688.png)
 
@@ -26,13 +26,13 @@
 ![Lady in Yellow Farbpalette](https://user-images.githubusercontent.com/100348179/167305739-ec346de9-f0f4-4240-8206-461e04f82b3a.PNG)
 
 
-### NPCs
+##  NPCs
 
-## Skizze
+### Skizze
 
 ![Türsteher + Mafiaboss](https://user-images.githubusercontent.com/100348179/167305652-15caa626-7c5d-4f6a-9100-dd2d0e6aa3a0.JPG)
 
-## gepixelt
+###  gepixelt
 
 ![Türsteher02_neu](https://user-images.githubusercontent.com/100348179/167305664-05b2825e-3fac-4840-9271-e3bf3c0393be.png)
 
@@ -44,22 +44,22 @@
 
 ![NPC_1](https://user-images.githubusercontent.com/100348179/167305675-ed25fa03-76df-43b1-af3c-c7f6627b8416.png)
 
-### Angangslevel
+## Angangslevel
 
-## Skizze
+### Skizze
 
 ![Angangsszene](https://user-images.githubusercontent.com/100348179/167305762-e3bb60fb-6a31-4677-81a7-f83157679b56.png)
 
-## gepixelt 128x64
+### gepixelt 128x64
 
 ![Anfangsszene pixel](https://user-images.githubusercontent.com/100348179/167305775-81a017cb-ec43-4e5b-ae87-2c7db92776e2.png)
 
-## gepixelt 508x380
+### gepixelt 508x380
 
 ![Anfangsszene pixel besser](https://user-images.githubusercontent.com/100348179/167305850-7c53cee2-4a39-491c-9d7e-75e9222727ef.png)
 
 
-### potenzielle Indoor Perspektive  
+##  potenzielle Indoor Perspektive  
 
 ![Indoor Perspektive](https://user-images.githubusercontent.com/100348179/164234291-b2065c5b-5b04-4194-8346-453e098312ea.JPG)
 
