@@ -14,3 +14,7 @@
 - Eventuell Taste zum Sprinten (eventuell Extra-Skill): **shift**
 - Eventuell Ducken: **strg**
 - Keine Mauseingabe (optional im Spielmenü)
+
+# Wichtige Links:
+[Wichtige_Links_080522.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8647407/Wichtige_Links_080522.docx)
+
