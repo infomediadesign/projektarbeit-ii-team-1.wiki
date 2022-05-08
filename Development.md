@@ -1,6 +1,7 @@
 # Festgelegte Daten:
 
-* ## Bildschirm-Größe/Auflösung auf: FullScreen (1920x1080) 16:9
+* ## Bildschirm-Größe/Auflösung auf: 
+- FullScreen (1920x1080) 16:9
 
 * ## Steuerung:
 - Laufen: WASD-/Pfeiltastensteuerung (beides soll möglich sein)
