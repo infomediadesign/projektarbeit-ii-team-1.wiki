@@ -1,6 +1,18 @@
 # Dokumentation
 [Dokumentation (Developer).docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8647421/Dokumentation.Developer.docx) (Stand: 8.5.2022)
 
+# Wichtige Links:
+
+- ClLion:
+https://www.jetbrains.com/clion/download/#section=windows
+- Visual Studio 2022:
+https://visualstudio.microsoft.com/de/downloads/
+- Github:
+https://desktop.github.com/
+- Raylib:
+https://github.com/chfhhd/raylibstarter
+
+
 # Festgelegte Daten:
 
 ## Bildschirmgröße/-auflösung: 
@@ -18,13 +30,3 @@
 - Eventuell Ducken: **Strg**
 - Keine Mauseingabe (optional im Spielmenü)
 
-# Wichtige Links:
-
-- ClLion:
-https://www.jetbrains.com/clion/download/#section=windows
-- Visual Studio 2022:
-https://visualstudio.microsoft.com/de/downloads/
-- Github:
-https://desktop.github.com/
-- Raylib:
-https://github.com/chfhhd/raylibstarter
