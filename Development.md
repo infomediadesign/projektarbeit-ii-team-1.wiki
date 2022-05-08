@@ -1,3 +1,5 @@
+[Dokumentation (Developer).docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8647421/Dokumentation.Developer.docx)
+
 # Festgelegte Daten:
 
 ## Bildschirmgröße/-auflösung: 
