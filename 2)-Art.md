@@ -76,7 +76,7 @@
 
 ### gepixelt 508x380
 
-![Anfangsszene pixel besser 2](https://user-images.githubusercontent.com/100348179/167407401-34d8e2ff-b829-4c79-92bc-4d12ca44a0a1.png)
+![Anfangsszene pixel besser](https://user-images.githubusercontent.com/100348179/167409130-d3a02f5f-82c9-4095-be38-72bfa928d817.png)
 
 ***
 
