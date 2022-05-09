@@ -106,6 +106,16 @@
 
 ***
 
+## Objekte
+
+![Martini Glas leer](https://user-images.githubusercontent.com/100348179/167414825-6297b586-ec88-4537-92ff-b357be9d4137.png)
+
+![Martini Glas gefüllt](https://user-images.githubusercontent.com/100348179/167414840-e906db94-3645-4a1e-9182-b7d4269fe2f6.png)
+
+![Martini Glas gefüllt mit olive](https://user-images.githubusercontent.com/100348179/167414847-d621f81e-f2f9-4b5c-a73c-31a7684ab385.png)
+
+***
+
 ##  potenzielle Indoor Perspektive  
 
 ![Indoor Perspektive](https://user-images.githubusercontent.com/100348179/164234291-b2065c5b-5b04-4194-8346-453e098312ea.JPG)
