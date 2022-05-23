@@ -30,3 +30,7 @@ https://github.com/chfhhd/raylibstarter
 - Eventuell Ducken: **Strg**
 - Keine Mauseingabe (optional im Spielmenü)
 
+## Klassenstruktur:
+![image](https://user-images.githubusercontent.com/100346457/169832125-5668cab1-57b1-4f20-9b8b-b74cfaf37821.png)
+
+
