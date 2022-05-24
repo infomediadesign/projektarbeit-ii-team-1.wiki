@@ -11,7 +11,7 @@ https://visualstudio.microsoft.com/de/downloads/
 - GitHub:
 https://desktop.github.com/
 - Raylib:
-https://github.com/chfhhd/raylibstarter
+https://github.com/chfhhd/raylibstarter-minimal
 
 
 # Festgelegte Daten:
