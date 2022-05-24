@@ -1,5 +1,6 @@
 # Dokumentation
-[Dokumentation (Developer).docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8647421/Dokumentation.Developer.docx) (Stand: 8.5.2022)
+[Dokumentation (Developer).docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8763562/Dokumentation.Developer.docx) (Stand: 23.5.2022)
+
 
 # Wichtige Links:
 
@@ -7,7 +8,7 @@
 https://www.jetbrains.com/clion/download/#section=windows
 - Visual Studio 2022:
 https://visualstudio.microsoft.com/de/downloads/
-- Github:
+- GitHub:
 https://desktop.github.com/
 - Raylib:
 https://github.com/chfhhd/raylibstarter
