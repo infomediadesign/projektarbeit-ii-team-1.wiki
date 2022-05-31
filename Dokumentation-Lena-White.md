@@ -48,7 +48,7 @@ Hier sind die Arbeitsschritte von Lena White hinterlegt (für Arbeitsprozessberi
 # 17. Mai
 * Überlegen der Struktur von Haupt- & Pausenmenü:
 - Eigene Klasse für Options erstellen?
-- Hauptmenü (mit Sprites, 3 Optionen):
+- **Hauptmenü** (mit Sprites, 3 Optionen):
 1) Game starten
 2) Optionen (eigene Klasse?)
 --> a. Controls
@@ -57,7 +57,7 @@ Hier sind die Arbeitsschritte von Lena White hinterlegt (für Arbeitsprozessberi
 3) Credits
 4) Game beenden
 
-- Pausenmenü
+- **Pausenmenü**
 1) Resume Game
 2) Optionen (eigene Klasse?)
 --> a. Controls
