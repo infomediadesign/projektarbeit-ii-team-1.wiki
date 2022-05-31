@@ -47,25 +47,24 @@ Hier sind die Arbeitsschritte von Lena White hinterlegt (für Arbeitsprozessberi
 
 # 17. Mai
 * Überlegen der Struktur von Haupt- & Pausenmenü:
-- Hauptmenü gestalten (mit Sprites)
+- Hauptmenü (mit Sprites)
 - Eigene Klasse für Options erstellen?
-- Hauptmenü
-- Drei Optionen:
-1)	Game starten
-2)	Optionen (eigene Klasse?)
-a.	Controls
-b.	Musiklautstärke
-c.	(Graphics?)
-3)	Credits
-4)	Game beenden
+- Hauptmenü (Drei Optionen):
+1) Game starten
+2) Optionen (eigene Klasse?)
+a. Controls
+b. Musiklautstärke
+c. (Graphics?)
+3) Credits
+4) Game beenden
 
 - Pausenmenü
-1)	Resume Game
-2)	Optionen (eigene Klasse?)
-a.	Controls
-b.	Musiklautstärke
-c.	(Graphics?)
-3)	Zurück zum Hauptmenü
+1) Resume Game
+2) Optionen (eigene Klasse?)
+a. Controls
+b. Musiklautstärke
+c. (Graphics?)
+3) Zurück zum Hauptmenü
 
 # 23. Mai
 * Protokollieren von Developer-Meeting
