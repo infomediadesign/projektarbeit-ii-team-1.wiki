@@ -8,6 +8,14 @@ Hier sind die Arbeitsschritte von Lena White hinterlegt. It's a work in progress
 
 # 7. April
 * Sammeln von Ideen für Ägypten-Setting & Erstellen von Moodboard:
+- Ideen:
+Inspiration: Totenbuch
+Bevor ein Verstorbener in die Unterwelt gelangen kann, müssen verschiedene Prüfungen bestanden werden
+Einbauen von verschiedenen Gegnern & Puzzles
+z. B. Kämpfen gegen verschiedene Götter, Hieroglyphenrätsel um Türen & Truhen öffnen zu können für verschiedene Items (Waffen, Heiltränke, Special Items, …), Druckplattenrätsel mit Schlangengrube, etc.
+![image](https://user-images.githubusercontent.com/100346457/171131782-8d2f24a9-602c-44d7-9a8d-8412b0b3ba3c.png)
+
+
 ![image](https://user-images.githubusercontent.com/100346457/171130569-8fc3f6d8-2468-4da1-82d0-987dc4d579b7.png)
 ![image](https://user-images.githubusercontent.com/100346457/171130730-b28ff4de-1331-4fbf-a396-a82fa45c8cde.png)
 ![image](https://user-images.githubusercontent.com/100346457/171130870-46473835-1510-4f97-9b24-e0fb86203416.png)
