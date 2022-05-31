@@ -5,12 +5,13 @@
 ### Früher April (4.04.- 14.04.)
 
 **Generell:**
-* Ideenfindung für Features / Setting (Brainstorming) [~3h]
+* Ideenfindung für Features / Setting / Vision Statement (Brainstorming) [~3h]
 
 ### Gesamter April (4.04. - 30.04.)
 
 **Generell:**
-* 
+* Vorbereitung auf den ersten Pitch [~2h]
+* Dokumentation (17.05.) [~1h]
 
 **Code:**
 * Recherche zu Shadern und Lighting-FX für die Raylib (25.04.) [~3h]
@@ -29,11 +30,11 @@
 ### Früher Mai (01.05. - 16.05.)
 
 **Code:**
-* Einarbeiten in CLion (Über den gesamten Zeitraum)
+* Einarbeiten in CLion (Über den gesamten Zeitraum) [~2h]
 * Auseinandersetzen mit dem Raylibstarter-Template (16.05.) [~1h]
 * Grobe graphische Ausarbeitung (16.05.) [~1h]
 ![](https://cdn.discordapp.com/attachment# Arbeitsprozessbericht
-* Grobplanung der Player-Klasse (16.05. [~1h]
+* Grobplanung der Player-Klasse (16.05.) [~1h]
 
 **Musik:**
 * Übungen in Ableton (06.05.) [~2h]
@@ -42,7 +43,8 @@
 ### Später Mai (17.05. - 31.05.)
 
 **Code:**
-* 
+* Codeübungen, um mit Funktionen der Raylib und der IDE vertrauter zu werden (21.05., 30.05.) [~4h]
 * Erster Entwurf und graphische Ausarbeitung einer neuen Klassenstruktur für Szenen, Diskussion mit dem Team (23.05.) [~2h]
 ![](https://cdn.discordapp.com/attachments/960532532917596180/978288508684894288/unknown.png)
-* 
+* Erster Entwurf für eine Klassenstruktur für NPCs (29.05.) [~3h]
+![](https://cdn.discordapp.com/attachments/960532532917596180/980469544269262908/unknown.png)
