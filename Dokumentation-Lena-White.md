@@ -7,10 +7,15 @@ Hier sind die Arbeitsschritte von Lena White hinterlegt. It's a work in progress
 * Protokollieren von Meeting
 
 # 7. April
+* Sammeln von Ideen für Ägypten-Setting & Erstellen von Moodboard:
+![image](https://user-images.githubusercontent.com/100346457/171130569-8fc3f6d8-2468-4da1-82d0-987dc4d579b7.png)
+![image](https://user-images.githubusercontent.com/100346457/171130730-b28ff4de-1331-4fbf-a396-a82fa45c8cde.png)
+![image](https://user-images.githubusercontent.com/100346457/171130870-46473835-1510-4f97-9b24-e0fb86203416.png)
+
 * Protokollieren von Meeting
 
 # 11. April
-* Sammeln von Ideen für das festgelegt Cyberpunk/80er-Disco-Setting:
+* Sammeln von Ideen für das final festgelegte Cyberpunk/80er-Disco-Setting:
 - Themed Bars (Western, typisch 80s, Oktoberfest, Future, etc.)
 	--> alles in einem Gebäude, aber auf verschiedenen Etagen
 - Waffen: Discokugelgranate/-bombe, Bierflaschenpistole (schießt Bierdeckel), Schallplattenfrisbees, etc.
