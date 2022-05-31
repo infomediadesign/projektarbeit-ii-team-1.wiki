@@ -24,7 +24,7 @@ Hier sind die Arbeitsschritte von Lena White hinterlegt. It's a work in progress
 * Protokollieren von Meeting
 
 # 11. April
-* Sammeln von Ideen für das final festgelegte Cyberpunk/80er-Disco-Setting:
+* Sammeln von Ideen für das final festgelegte **Cyberpunk/80er-Disco-Setting**:
 - Themed Bars (Western, typisch 80s, Oktoberfest, Future, etc.)
 	--> alles in einem Gebäude, aber auf verschiedenen Etagen
 - Waffen: Discokugelgranate/-bombe, Bierflaschenpistole (schießt Bierdeckel), Schallplattenfrisbees, etc.
