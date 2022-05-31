@@ -48,3 +48,10 @@
 ![](https://cdn.discordapp.com/attachments/960532532917596180/978288508684894288/unknown.png)
 * Erster Entwurf für eine Klassenstruktur für NPCs (29.05.) [~3h]
 ![](https://cdn.discordapp.com/attachments/960532532917596180/980469544269262908/unknown.png)
+
+**Musik:**
+* Weiteres Üben mit Cubase [~2h]
+
+### Mai Zusammenfassung
+
+Im Mai habe ich weniger programmiert, als mir eigentlich lieb war. Ich fand es schwer, erste Features einzubauen, nicht weil sie schwer zu programmieren waren, sondern weil ich nicht wusste, wo und wie genau ich anfangen sollte. Stattdessen habe ich etwas präzisere Entwürfe für das Projekt erstellt und mich etwas mehr mit Sound-Design auseinandergesetzt, da ich noch etwas unsicher war, welche DAW ich für dieses Projekt benutzen sollte.
