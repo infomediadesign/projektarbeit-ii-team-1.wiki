@@ -9,6 +9,9 @@
 
 ### Gesamter April (4.04. - 30.04.)
 
+**Generell:**
+* 
+
 **Code:**
 * Recherche zu Shadern und Lighting-FX für die Raylib (25.04.) [~3h]
 * Recherche zu Raylib-Funktionen [~1h]
@@ -23,13 +26,23 @@
 
 ## Mai
 
-### Früher Mai
+### Früher Mai (01.05. - 16.05.)
 
 **Code:**
+* Einarbeiten in CLion (Über den gesamten Zeitraum)
 * Auseinandersetzen mit dem Raylibstarter-Template (16.05.) [~1h]
 * Grobe graphische Ausarbeitung (16.05.) [~1h]
 ![](https://cdn.discordapp.com/attachment# Arbeitsprozessbericht
 * Grobplanung der Player-Klasse (16.05. [~1h]
 
 **Musik:**
+* Übungen in Ableton (06.05.) [~2h]
 * Intensives Auseinandersetzen mit Cubase (13.05.) [~6h]
+
+### Später Mai (17.05. - 31.05.)
+
+**Code:**
+* 
+* Erster Entwurf und graphische Ausarbeitung einer neuen Klassenstruktur für Szenen, Diskussion mit dem Team (23.05.) [~2h]
+![](https://cdn.discordapp.com/attachments/960532532917596180/978288508684894288/unknown.png)
+* 
