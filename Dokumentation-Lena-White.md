@@ -25,8 +25,14 @@ Hier sind die Arbeitsschritte von Lena White hinterlegt. It's a work in progress
 # 2. Mai
 * Protokollieren von Meeting
 
+# 8. Mai
+* Protokollieren von Developer-Meeting
+
 # 16. Mai
 * Protokollieren von Meeting
+
+# 23. Mai
+* Protokollieren von Developer-Meeting
 
 # 24. Mai
 * Festgelegte Klassenstruktur erstellt.
