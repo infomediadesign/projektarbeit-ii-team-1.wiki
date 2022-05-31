@@ -49,4 +49,4 @@ Hier sind die Arbeitsschritte von Lena White hinterlegt. It's a work in progress
 * Protokollieren von Developer-Meeting
 
 # 24. Mai
-* Festgelegte Klassenstruktur erstellt.
+* Festgelegte Klassenstruktur erstellt & auf GitHub gepusht
