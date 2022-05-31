@@ -33,7 +33,7 @@
 * Einarbeiten in CLion (Über den gesamten Zeitraum) [~2h]
 * Auseinandersetzen mit dem Raylibstarter-Template (16.05.) [~1h]
 * Grobe graphische Ausarbeitung (16.05.) [~1h]
-![](https://cdn.discordapp.com/attachment# Arbeitsprozessbericht
+![](https://cdn.discordapp.com/attachment
 * Grobplanung der Player-Klasse (16.05.) [~1h]
 
 **Musik:**
