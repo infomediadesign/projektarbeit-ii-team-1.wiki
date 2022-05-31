@@ -1,4 +1,4 @@
-Hier sind die Arbeitsschritte von Lena White hinterlegt. It's a work in progress thing.
+Hier sind die Arbeitsschritte von Lena White hinterlegt (für Arbeitsprozessbericht). It's a work in progress thing.
 
 # 4. April
 * Sammeln von Ideen fürs Setting
