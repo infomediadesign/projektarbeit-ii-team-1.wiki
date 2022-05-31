@@ -28,4 +28,8 @@
 **Code:**
 * Auseinandersetzen mit dem Raylibstarter-Template (16.05.) [~1h]
 * Grobe graphische Ausarbeitung (16.05.) [~1h]
-![](https://cdn.discordapp.com/attachments/960532532917596180/975758262546874408/unknown.png)
+![](https://cdn.discordapp.com/attachment# Arbeitsprozessbericht
+* Grobplanung der Player-Klasse (16.05. [~1h]
+
+**Musik:**
+* Intensives Auseinandersetzen mit Cubase (13.05.) [~6h]
