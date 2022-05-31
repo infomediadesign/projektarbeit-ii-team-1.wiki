@@ -55,3 +55,4 @@
 ### Mai Zusammenfassung
 
 Im Mai habe ich weniger programmiert, als mir eigentlich lieb war. Ich fand es schwer, erste Features einzubauen, nicht weil sie schwer zu programmieren waren, sondern weil ich nicht wusste, wo und wie genau ich anfangen sollte. Stattdessen habe ich etwas präzisere Entwürfe für das Projekt erstellt und mich etwas mehr mit Sound-Design auseinandergesetzt, da ich noch etwas unsicher war, welche DAW ich für dieses Projekt benutzen sollte.
+Außerdem haben mir meine Diagramme bewiesen, dass es die richtige Entscheidung war, nicht Art & Design als Studienschwerpunkt zu wählen
