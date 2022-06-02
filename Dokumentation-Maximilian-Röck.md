@@ -47,7 +47,7 @@
 * Codeübungen, um mit Funktionen der Raylib und der IDE vertrauter zu werden (21.05., 30.05.) [~4h]
 * Erster Entwurf und grobe graphische Ausarbeitung einer neuen Klassenstruktur für Szenen, Diskussion mit dem Team (23.05.) [~2h]
 ![](https://cdn.discordapp.com/attachments/960532532917596180/978288508684894288/unknown.png)
-* Erster Entwurf für eine Klassenstruktur für NPCs (29.05.) [~3h]
+* Erster Entwurf für eine Klassenstruktur für NPCs und Player (29.05.) [~3h]
 ![](https://cdn.discordapp.com/attachments/960532532917596180/980469544269262908/unknown.png)
 
 **Musik:**
