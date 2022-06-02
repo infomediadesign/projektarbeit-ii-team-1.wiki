@@ -20,6 +20,7 @@
 **Musik:**
 * Recherche zu DAWs (z.B. Ableton-Tutorials, Einarbeiten in Cubase) [~4h]
 * Erzeugung von simplen Tracks und Beats, um sich an das Musikgenre der Wahl (irgendwas zwischen 80er-Disco und Synthwave) heranzutasten (Fehlende Erfahrung) [~5h]
+![](https://cdn.discordapp.com/attachments/259449578934370305/981875137693491250/unknown.png)
 
 ### April Zusammenfassung
 
