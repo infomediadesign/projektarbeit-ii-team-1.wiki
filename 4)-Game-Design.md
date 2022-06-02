@@ -1,5 +1,5 @@
 ## Vision Statement
-Ein Binding of Isaac ähnlicher Roguelike Dungeon Crawler in Pixel Art Grafik mit Top Down Ansicht im "Cyberpunk trifft 80er-Jahre Disco"-Setting mit rundenbasierten Kämpfen wie in Pokémon und kleinen Collectibles nach Assassins Creed Manier sowie kleinen Raum Rätseln. 
+Ein Binding of Isaac ähnlicher Roguelike Dungeon Crawler in Pixel Art Grafik mit Top-Down-Ansicht im "Cyberpunk trifft 80er-Jahre Disco"-Setting mit rundenbasierten Kämpfen wie in Pokémon und kleinen Collectibles nach Assassin's Creed Manier sowie kleinen Raum Rätseln. 
 
 ***
 
