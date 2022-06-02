@@ -22,7 +22,7 @@
 * Erzeugung von simplen Tracks und Beats, um sich an das Musikgenre der Wahl (irgendwas zwischen 80er-Disco und Synthwave) heranzutasten (Fehlende Erfahrung) [~5h]
 ![](https://cdn.discordapp.com/attachments/259449578934370305/981875137693491250/unknown.png)
 
-### April Zusammenfassung
+### April Recap
 
 Über den April war ich sehr mit dem Portfolio für das Modul Programmierung I beschäftigt. Die Zeit, die ich für das Projekt erübrigen konnte, nutze ich vor Allem für die Recherche zu meinen Aufgaben.
 
@@ -53,7 +53,7 @@
 **Musik:**
 * Weiteres Üben mit Cubase [~2h]
 
-### Mai Zusammenfassung
+### Mai Recap
 
 Im Mai habe ich weniger programmiert, als mir eigentlich lieb war. Ich fand es schwer, erste Features einzubauen, nicht weil sie schwer zu programmieren waren, sondern weil ich nicht wusste, wo und wie genau ich anfangen sollte. Stattdessen habe ich etwas präzisere Entwürfe für das Projekt erstellt und mich etwas mehr mit Sound-Design auseinandergesetzt, da ich noch etwas unsicher war, welche DAW ich für dieses Projekt benutzen sollte.
 Außerdem haben mir meine Diagramme bewiesen, dass es die richtige Entscheidung war, nicht Art & Design als Studienschwerpunkt zu wählen
