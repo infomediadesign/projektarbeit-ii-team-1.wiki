@@ -63,5 +63,4 @@ Außerdem haben mir meine Diagramme bewiesen, dass es die richtige Entscheidung 
 ### Früher Juni
 
 **Musik:**
-* Einarbeiten in Sidechain Compression (Ducker) und EQ (03.06.) [~4h]
-![](https://cdn.discordapp.com/attachments/259449578934370305/982084685213626368/unknown.png)
+* [Einarbeiten in Sidechain Compression (Ducker) und EQ](https://youtu.be/sB8Uudxb_zU) (03.06.) [~4h]
