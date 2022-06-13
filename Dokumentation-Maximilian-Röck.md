@@ -64,6 +64,7 @@ Außerdem haben mir meine Diagramme bewiesen, dass es die richtige Entscheidung 
 
 **Code:**
 * Erste Implementierung der Klassenstruktur für Actors im Testbranch, Implementierung einzelner Methoden, z.B. player.move(). (05.06.) [~2h]
+* Beginn der Implementierung von Interaktionen mit NPCs (13.06.) [~2h]
 
 **Musik:**
 * [Einarbeiten in Sidechain Compression (Ducker) und EQ](https://youtu.be/sB8Uudxb_zU) (03.06.) [~4h]
