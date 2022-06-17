@@ -1,4 +1,4 @@
-# Team Mitglieder und Rollen
+# 1.1 Team Mitglieder und Rollen
 
 ### Projekt Management:
 * Marko Lapadatovic
@@ -19,7 +19,7 @@
 * Maximilian Röck
 * Lena White 
 
-# Meeting Termine
+# 1.2 Meeting Termine
 ## großes Team Meeting
 * Montags
 
