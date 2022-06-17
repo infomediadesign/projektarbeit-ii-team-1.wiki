@@ -30,5 +30,5 @@
 
 ## Projektstrukturplan
 
-![Projektstrukturplan](https://user-images.githubusercontent.com/100348179/165281300-ad058348-8808-47db-b8c0-d6391d861d8c.PNG)
+[Projektstrukturplan.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8926716/Projektstrukturplan.pdf)
 
