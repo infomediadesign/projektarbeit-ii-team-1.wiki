@@ -32,3 +32,5 @@
 ## SCRUM Meeting Dev
 * flexibel
 
+**Game Design Dokument**
+[1. Ideenfindung](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/1.-Ideenfindung)
