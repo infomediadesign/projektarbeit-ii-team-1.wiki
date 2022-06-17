@@ -1,4 +1,4 @@
-# 1.1 Team Mitglieder und Rollen
+#Team Mitglieder und Rollen
 
 ### Projekt Management:
 * Marko Lapadatovic
@@ -19,12 +19,12 @@
 * Maximilian Röck
 * Lena White 
 
-# 1.2 Meeting Termine
+#Meeting Termine
 ## großes Team Meeting
-* Montags
+* montags
 
 ## SCRUM Team Meeting
-* Mittwochs
+* mittwochs
 
 ## SCRUM Meeting Art
 * flexibel
