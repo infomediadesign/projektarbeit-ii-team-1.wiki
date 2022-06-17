@@ -21,10 +21,10 @@
 
 #Meeting Termine
 ## großes Team Meeting
-* montags
+* Montag
 
 ## SCRUM Team Meeting
-* mittwochs
+* Mittwoch
 
 ## SCRUM Meeting Art
 * flexibel
