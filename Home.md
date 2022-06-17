@@ -33,4 +33,13 @@
 * flexibel
 
 **Game Design Dokument**
+
 [1. Ideenfindung](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/1.-Ideenfindung)
+
+[2. Overview](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/2.-Overview)
+
+[3. Lore, World, Environment, Charaktere, Konfliktdarstellung](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/3.-Lore,-World,-Environment,-Charaktere,-Konfliktdarstellung)
+
+[4. Gameplay, Mechaniken](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/4.-Gameplay,-Mechaniken)
+
+
