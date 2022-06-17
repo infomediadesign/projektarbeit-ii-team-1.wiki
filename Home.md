@@ -1,4 +1,4 @@
-#Team Mitglieder und Rollen
+# Team Mitglieder und Rollen
 
 ### Projekt Management:
 * Marko Lapadatovic
