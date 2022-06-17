@@ -1,18 +1,18 @@
 # Team Mitglieder und Rollen
 
-### Projekt Management:
+### Projekt Management
 * Marko Lapadatovic
 
 
-### Lead Programmer:
+### Lead Programmer
 * Sefer Tokdilli 
 
 
-### Artist:
+### Artist
 * Leah Berner
 
 
-### Programmer:
+### Programmer
 * Maximilian Röck
 * Lena White 
 
