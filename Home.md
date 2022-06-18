@@ -41,6 +41,6 @@
 
 ## [3. Lore, World, Environment, Charaktere, Konfliktdarstellung](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/3.-Lore,-World,-Environment,-Charaktere,-Konfliktdarstellung)
 
-## [4. Gameplay, Mechaniken, Kampf und Interaktionssystem](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/4.-Gameplay,-Mechaniken)
+## [4. Gameplay, Mechaniken, Kampf und Interaktionssystem](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/4.-Gameplay,-Mechaniken,-Kampf-und-Interaktionssystem)
 
 
