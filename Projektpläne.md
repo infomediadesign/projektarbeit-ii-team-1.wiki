@@ -16,7 +16,7 @@
 
 ## Terminplan  
 
-![Terminplan](https://user-images.githubusercontent.com/100348179/165280767-5f1356cf-7755-475b-b2ae-80a58896c377.PNG)
+![Terminplan](https://user-images.githubusercontent.com/100348179/174441590-9f076e99-6e7b-4a68-a5f2-bc9cd9669aba.PNG)
 
 [Terminplan.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/8521653/Terminplan.pdf)
 
