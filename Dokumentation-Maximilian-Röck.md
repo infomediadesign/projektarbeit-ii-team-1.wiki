@@ -75,4 +75,4 @@ Außerdem haben mir meine Diagramme bewiesen, dass es die richtige Entscheidung 
 
 **Code:**
 * Erstellen eines Klassendiagramms mit einigen Implementierungsdetails (17.06.) [~3h]
-![](https://cdn.discordapp.com/attachments/259449578934370305/988862758990807090/unknown.png)
+![](https://cdn.discordapp.com/attachments/259449578934370305/988863168740728842/unknown.png)
