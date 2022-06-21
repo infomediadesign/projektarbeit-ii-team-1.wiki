@@ -63,7 +63,7 @@
 ### [5.3 Audio](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/5.-Interface-Design#53-audio)
 ## [6. Level Design](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/6.-Level-Design)
 ### [6.1 Level](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/6.-Level-Design#61-level)
-##[7. Game Art](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/7.-Game-Art)
+## [7. Game Art](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/7.-Game-Art)
 ### [7.1 Art Style](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/7.-Game-Art#71-art-style)
 ### [7.2 Schrift](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/7.-Game-Art#72-schrift)
 ### [7.3 Game Assets](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/7.-Game-Art#73-game-assets)
