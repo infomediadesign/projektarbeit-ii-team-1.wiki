@@ -77,7 +77,7 @@ Außerdem haben mir meine Diagramme bewiesen, dass es die richtige Entscheidung 
 * Erstellen eines Klassendiagramms mit einigen Implementierungsdetails (17.06.) [~3h]
 ![](https://cdn.discordapp.com/attachments/259449578934370305/988863168740728842/unknown.png)
 * Überarbeitung des Interaktionssystems (25.06.2022) [~1h]
-* Fast vollständige Implementierung von Charakteranimationen, für die Fertigstellung muss eine Absprache mit den Artists bzgl. Vereinheitlichung der Spritesheets erfolgen. Für diese Funktion habe ich mich an einem Raylib-Beispiel orientiert und habe den Code an unsere Bedürfnisse angepasst.
+* Fast vollständige Implementierung von Charakteranimationen, für die Fertigstellung muss eine Absprache mit den Artists bzgl. Vereinheitlichung der Spritesheets erfolgen. Für diese Funktion habe ich mich an einem Raylib-Beispiel orientiert und habe den Code an unsere Bedürfnisse angepasst. (29.06.) [~3h]
 
 **Musik:**
 * Anfang der Komposition eines Tracks (21.06.) [~2h]
