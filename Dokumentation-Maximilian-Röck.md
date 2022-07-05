@@ -81,3 +81,15 @@ Außerdem haben mir meine Diagramme bewiesen, dass es die richtige Entscheidung 
 
 **Musik:**
 * Anfang der Komposition eines Tracks (21.06.) [~2h]
+
+### Juni Recap
+
+Im Juni habe ich einige Features fertigstellen können, allerdings wurde meine Arbeit dadurch beeinträchtigt, dass ich aus diversen Gründen fast der Einzige war, der am Spiel programmiert hat. So konnte ich beispielsweise die player.interact-Funktion noch nicht final implementieren, weil die Level-Klasse, auf die ich sie anpassen musste, noch nicht implementiert war.
+
+## Juli
+
+### Früher Juli
+
+**Code:**
+* Jede Methode, die mit Actors interagiert (bspw. player.interact und player.checkActorCollision) wurde aktualisiert, damit sie Smartpointer als Parameter akzeptieren, statt Objekte der Prop-Klasse und seiner Kinder. Dadurch können innerhalb dieser Methoden Werte des übergebenen Objekts per Referenz beeinflusst werden (05.07.) [~1h]
+* Implementierung eines Kollisionssystems für Spieler mit NPCs. Lösung: Die Kollisionsbox des NPCs wird in seine Kanten aufgeteilt (die technisch gesehen als sehr, sehr dünne Rechtecke definiert werden). Kollidiert der Spieler mit einer Kante, wird er an seine letzte Position zurückgesetzt und die jeweilige Richtungstaste, beispielsweise "W", wenn der Spieler mit der unteren Kante kollidiert, wird durch ein Attribut der Player-Klasse gesperrt. Zuvor wurden die Bewegungstasten nicht gesperrt, sondern der Spieler wurde nur auf einer Koordinatenachse an die Kollisionskante zurückgesetzt (bspw. wurde nur die x-Achse angepasst, wenn der Spieler mit der linken Kante kollidierte). Diese Methode erlaubte Clipping, wenn zwei Bewegungstasten gleichzeitig gedrückt wurden, also wurde der Code verworfen und durch die oben genannte Methode ersetzt, die fehlerrobuster ist. (05.07.) [~3h]
