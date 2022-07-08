@@ -29,7 +29,8 @@
 * flexibel
 
 ## SCRUM Meeting Dev
-* flexibel
+* Montag (nach allgemeinem Team-Meeting; nach Bedarf)
+* Freitag
 
 ***
 
