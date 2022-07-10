@@ -1,5 +1,5 @@
 ## Testplanung
-![Testplan](https://user-images.githubusercontent.com/100348179/176743795-72a5f641-53e1-4dd8-b776-ae7af9758134.png)
+![Testplan](https://user-images.githubusercontent.com/100098226/178142379-39c5dca9-ba90-4e01-9500-29a108c9bd2c.png)
 
 ## Test Flow Diagramme
 ### Game Path
