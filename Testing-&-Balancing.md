@@ -34,4 +34,7 @@ Beispiel: Angriff = 20		Verteidigung: 8 		Schaden: Angriff – Verteidigung = 20
 Anschließend darf der Spieler den Gegner angreifen. Dieser rundenbasierte Kampf läuft so lange weiter, bis entweder der Spieler oder der NPC kein Leben mehr und somit verloren hat.
 ## Test Tree
 ![Test Tree Disco Undercover](https://user-images.githubusercontent.com/100098226/178141417-c99c7e76-fef9-4c9a-9116-c385072135e1.png)
+## Kombinatorische Test-Tabellen
+### Game Options - paarweise kombinatorische Tabelle
+![Options Paar-Tabelle](https://user-images.githubusercontent.com/100098226/178141665-61a0bce8-9796-41a6-9f08-d6787cc7774c.PNG)
 
