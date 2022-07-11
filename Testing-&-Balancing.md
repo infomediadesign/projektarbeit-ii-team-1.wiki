@@ -32,8 +32,25 @@ Der Test beginnt ab dem Punkt, an dem der Spieler im Kampf vor der Wahl steht, w
 Der Angriff des Gegners besteht immer nur aus einer einer Attacke aus einer Auswahl von insgesamt drei Attacken. Diese laufen in einer zuvor bestimmten Reihenfolge ab. Wenn der Gegner nun eine Attacke auf den Spieler ausgeübt hat, erhält dieser den Schadenswert des Angriffs abzüglich seines eigenen Verteidigungswertes. Dieser Verteidigungswert wird vom Grad der Augmentation bestimmt. Je mehr Augmentationen der Spieler an sich trägt, desto höher wird seine Verteidigung.
 Beispiel: Angriff = 20		Verteidigung: 8 		Schaden: Angriff – Verteidigung = 20 – 8 = 12
 Anschließend darf der Spieler den Gegner angreifen. Dieser rundenbasierte Kampf läuft so lange weiter, bis entweder der Spieler oder der NPC kein Leben mehr und somit verloren hat.
-## Test Tree
-![Test Tree Disco Undercover](https://user-images.githubusercontent.com/100098226/178141417-c99c7e76-fef9-4c9a-9116-c385072135e1.png)
+## Test Trees
+### Options
+![Options](https://user-images.githubusercontent.com/100098226/178312362-049ef659-61d7-4848-9114-3abb8a9ea3ff.PNG)
+
+### User Interface
+![User Interface](https://user-images.githubusercontent.com/100098226/178312388-216b3ba9-6774-48ac-a303-864e3decbcfb.PNG)
+
+### Game Path
+![Game Path](https://user-images.githubusercontent.com/100098226/178312397-3f5bac1a-1437-412b-a184-dbf76a1b4bde.PNG)
+
+### Player
+![Player](https://user-images.githubusercontent.com/100098226/178312411-e048300d-ee55-442f-857c-ba36d35571d5.PNG)
+
+### buyable Things
+![buyable things](https://user-images.githubusercontent.com/100098226/178312431-1d379f33-7a57-48aa-80d1-7f48301a1ab7.PNG)
+
+### Battle
+![battle](https://user-images.githubusercontent.com/100098226/178312452-355aa196-04a5-490a-95d4-7e90da543358.PNG)
+
 ## Kombinatorische Test-Tabellen
 ### Game Options - paarweise kombinatorische Tabelle
 ![Options Paar-Tabelle](https://user-images.githubusercontent.com/100098226/178141665-61a0bce8-9796-41a6-9f08-d6787cc7774c.PNG)
