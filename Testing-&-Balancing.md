@@ -40,10 +40,10 @@ Anschließend darf der Spieler den Gegner angreifen. Dieser rundenbasierte Kampf
 ![User Interface](https://user-images.githubusercontent.com/100098226/178312388-216b3ba9-6774-48ac-a303-864e3decbcfb.PNG)
 
 ### Game Path
-![Game Path](https://user-images.githubusercontent.com/100098226/178312397-3f5bac1a-1437-412b-a184-dbf76a1b4bde.PNG)
+![Game Path](https://user-images.githubusercontent.com/100098226/178312966-67e513b4-d722-400f-8742-21912f174d85.PNG)
 
 ### Player
-![Player](https://user-images.githubusercontent.com/100098226/178312411-e048300d-ee55-442f-857c-ba36d35571d5.PNG)
+![Player](https://user-images.githubusercontent.com/100098226/178312919-06758113-276d-4471-8b70-6cf463df2b0b.PNG)
 
 ### buyable Things
 ![buyable things](https://user-images.githubusercontent.com/100098226/178312431-1d379f33-7a57-48aa-80d1-7f48301a1ab7.PNG)
