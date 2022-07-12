@@ -16,6 +16,10 @@
 ### Kampf
 ![Flow Diagramm Kampf allgemein](https://user-images.githubusercontent.com/100098226/178141473-0dbe511d-274d-4a78-924a-ded4ec2289c1.png)
 
+### UI und Einstellungen
+![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178478894-7515ec03-ae81-4047-9f88-3d3e20358279.png)
+
+
 Ausgangssituation für den Test: der Spieler ist am Leben
 Wenn der Spieler mit einem Gegner interagiert, soll er noch die Möglichkeit haben zu fliehen, bevor er sich auf einen Kampf einlässt. Von hier aus existieren nur noch zwei Möglichkeiten: Der Spieler gewinnt den Kampf oder er verliert und fliegt auf.
 ### Offense Mechanik
