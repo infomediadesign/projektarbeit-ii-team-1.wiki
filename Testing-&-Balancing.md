@@ -17,8 +17,8 @@
 ![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178499809-de6e10e2-89ed-4a65-b615-cb3b3988d4e8.png)
 ### Inventar
 ![Inventar](https://user-images.githubusercontent.com/100348179/178499859-2cba70b8-7976-4139-8008-f67a44ad7181.png)
-###Augmentationen
-
+### Kampfsystem
+![Kampfsystem](https://user-images.githubusercontent.com/100348179/178524122-ab4585e0-2fcd-49fa-ba09-612d8fabcf7f.png)
 ### Kampf
 ![Flow Diagramm Kampf allgemein](https://user-images.githubusercontent.com/100098226/178141473-0dbe511d-274d-4a78-924a-ded4ec2289c1.png)
 
