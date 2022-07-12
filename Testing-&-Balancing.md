@@ -13,11 +13,12 @@
 ### Items
 ![Items simpel](https://user-images.githubusercontent.com/100098226/178141366-26b97ca7-3c7c-4d63-a7ce-804fa664bd0d.PNG)
 ![Items detailliert](https://user-images.githubusercontent.com/100098226/178141368-950017c5-91af-4141-ae97-241478125e4a.PNG)
+### UI und Einstellungen
+![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178478894-7515ec03-ae81-4047-9f88-3d3e20358279.png)
 ### Kampf
 ![Flow Diagramm Kampf allgemein](https://user-images.githubusercontent.com/100098226/178141473-0dbe511d-274d-4a78-924a-ded4ec2289c1.png)
 
-### UI und Einstellungen
-![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178478894-7515ec03-ae81-4047-9f88-3d3e20358279.png)
+
 
 
 Ausgangssituation für den Test: der Spieler ist am Leben
