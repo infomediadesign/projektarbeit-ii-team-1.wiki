@@ -68,20 +68,32 @@ Anschließend darf der Spieler den Gegner angreifen. Dieser rundenbasierte Kampf
 ### Options
 ![Options](https://user-images.githubusercontent.com/100098226/178312362-049ef659-61d7-4848-9114-3abb8a9ea3ff.PNG)
 
+In den Optionen lässt sich der Grad der Helligkeit und beim Sound die Lautstärke der Musik und der Soundeffekte einstellen. Außerdem kann der Spieler zwischen Fullscreen und dem Fenstermodus wählen.
+
 ### User Interface
 ![User Interface](https://user-images.githubusercontent.com/100098226/178312388-216b3ba9-6774-48ac-a303-864e3decbcfb.PNG)
+
+Die Kamera ist im Spiel auf den Spieler fokussiert. Dies sieht man im Game Screen, der sich stetig mit dem Spieler mitbewegt, welcher sich in der Mitte des Screens bewegt. In der oberen linken Ecke ist eine Anzeige sichtbar mit Informationen über die Geldmenge im Besitz des Spielers und das Level, in dem sich der Spieler gerade befindet. Der Battle Screen besteht aus einem Bild, in dem der Spieler und der Gegner eine feste Position besitzen. In den Ecken ist jeweils die Lebensanzeige zu sehen und am unteren Screen-Rand sind Buttens für die verschiedenen Attacken und dem Inventar, zwischen denen der Spieler wählen kann. Es existieren zwei verschiedene Shop Screens. In einem Shop lassen sich Items kaufen und in dem anderen Shop werden Augmentationen und Waffen-Upgrades verkauft. Der Skill Tree dient nur als Information für den Spieler, in dem er die Vorteile für jede Augmentation einsehen kann, unabhängig davon, ob diese bereits in seinem Besitz ist oder nicht.
 
 ### Game Path
 ![Game Path](https://user-images.githubusercontent.com/100098226/178312966-67e513b4-d722-400f-8742-21912f174d85.PNG)
 
+Der „normale“ Weg des Spielers durch das erste Level beginnt am Eingang des Clubs und endet mit dem Kampf gegen den Türsteher, um in das nächste Level zu gelangen. Wenn der Spieler den Kampf gegen der Türsteher umgehen möchte, kann er sich durch verschiedene Collectibles Zugang zu dem VIP-Raum verschaffen. Hier muss er lediglich gegen einen schwächeren Gegner kämpfen und kann anschließend direkt in das nächste Level gehen.
+
 ### Player
 ![Player](https://user-images.githubusercontent.com/100098226/178312919-06758113-276d-4471-8b70-6cf463df2b0b.PNG)
+
+Die Spielerfigur „Reece Carver“ kann sowohl optisch als Man als auch als Frau auftreten. Beide Körper lassen sich gleichermaßen augmentieren, beginnend mit dem linken Arm und endend mit dem rechten Auge. Nach jedem verlorenen Kampf beginnt der Spieler in dem jeweils anderen Körper erneut und verliert alle bereits erworbenen Augmentationen.
 
 ### buyable Things
 ![buyable things](https://user-images.githubusercontent.com/100098226/178312431-1d379f33-7a57-48aa-80d1-7f48301a1ab7.PNG)
 
+Es existieren zwei verschiedene Shops. Im Item Shop lassen sich Heal-Items in Form von Getränken kaufen. Außerdem kann sich der Spieler hier für die Kämpfe Frisbees und Discobomben zulegen. Beides sind einmalige Angriffe. Der Frisbee gibt dem Gegner Schaden als zusätzlichen Angriff und die Bombe stunned den Gegner, sodass dieser für eine Runde nicht angreifen kann. Im Dealer-Shop lassen sich zwei unterschiedliche Dinge erwerben. Zum einen die Augmentationen und zum anderen kann sich hier der Spieler jede Waffe, die in seinem Besitz ist, einmal upgraden lassen, um den Schaden zu erhöhen. Darunter fällt die Punch-Gun, die Cork-Gun und die Laser-Gun.
+
 ### Battle
 ![battle](https://user-images.githubusercontent.com/100098226/178312452-355aa196-04a5-490a-95d4-7e90da543358.PNG)
+
+Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfen möchte. Im Kampf kann er entscheiden, ob er den Gegner direkt mit einer Waffe attackieren möchte oder zuerst im Inventar Heal nehmen möchte. Falls im Besitz, kann als Zusatzattacke de Frisbee oder die Bombe aus dem Inventar auf den Gegner geworfen werden. Anschließend hat er noch die Wahl zwischen seinen Attacken. Nun ist der Spieler mit seinem Angriff fertig und der Gegner ist an der Reihe, sofern dieser noch am Leben ist.
 
 ## Kombinatorische Test-Tabellen
 ### Game Options - paarweise kombinatorische Tabelle
