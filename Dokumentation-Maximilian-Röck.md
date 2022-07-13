@@ -97,8 +97,8 @@ Im Juni habe ich einige Features fertigstellen können, allerdings wurde meine A
 `if (this->dialoguePlaying == true)
 	{
         std::string lineToLoad = this->rawDialogue[this->lineCounter];
-
-		// Closes dialogue when E is pressed while the final line is being displayed
+`
+`// Closes dialogue when E is pressed while the final line is being displayed
 		if (IsKeyPressed(KEY_E) && lineCounter == this->rawDialogue.size() - 1)		// Possible source for game crashing bugs
 		{																			// (subscript out of range)
 			this->stopDialogue();
