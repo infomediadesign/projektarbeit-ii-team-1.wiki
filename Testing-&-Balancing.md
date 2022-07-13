@@ -20,7 +20,7 @@ Level Aufbau Fragebogen mit Auswertung:
 ![Items simpel](https://user-images.githubusercontent.com/100098226/178141366-26b97ca7-3c7c-4d63-a7ce-804fa664bd0d.PNG)
 ![Items detailliert](https://user-images.githubusercontent.com/100098226/178141368-950017c5-91af-4141-ae97-241478125e4a.PNG)
 ### UI und Einstellungen
-![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178499809-de6e10e2-89ed-4a65-b615-cb3b3988d4e8.png)
+![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178763187-205b14b9-b52b-4713-9d55-9c2e85b34107.png)
 ### Inventar
 ![Inventar](https://user-images.githubusercontent.com/100348179/178499859-2cba70b8-7976-4139-8008-f67a44ad7181.png)
 ### Kampfsystem
