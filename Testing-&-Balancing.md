@@ -10,15 +10,30 @@ Level Aufbau Fragebogen mit Auswertung:
 ## Test Flow Diagramme
 ### Game Path
 ![Game Path](https://user-images.githubusercontent.com/100098226/178141351-17eecb14-8a0d-4e6b-b0d9-e82729e57813.PNG)
+
+Der Test beginnt nachdem der Spieler das Level betreten hat, kann er den zugänglichen Bereich zunächst erkunden. Manche NPCs dienen nur als Raumfüller, andere lassen sich ansprechen. Wenn der Spieler nun mit einem NPC interagiert, kann dieser ein normaler Club-Besucher oder ein Angestellter sein. Von ihnen erfährt der Spieler entweder Teile seiner Geschichte oder Informationen über den Club und der Gang. Zum anderen erfährt er auch von einem Puzzle, um in den VIP-Raum zu gelangen. Durch den Zugang zu diesem Raum kann der Spieler den Kampf gegen den Türsteher umgehen, um in das nächste Level zu gelangen. Wenn der Spieler den Barkeeper anspricht, kann er von ihm Items kaufen und wenn er den Dealer anspricht, kann er sich entweder Augmentationen oder Waffen-Upgrades kaufen. Ist der angesprochene NPC ein Gang-Mitglied, wir dieser gegen den Spieler kämpfen wollen. Wenn der Spieler dem Kampf zustimmt, jedoch verliert, wird seine Identität aufgedeckt. Anschließend wird sein gesamter Spielfortschritt bis zum ersten Level zurückgesetzt und er betritt erneut den Club mit einem anderen Körper. Wenn der Spieler den Kampf jedoch gewonnen hat, erhält dieser Belohnungen in Form von Geld und kann das Level weiter erkunden. Der Test endet, wenn der Spieler erfolgreich das erste Level angeschlossen hat.
+
 ### Steuerung
-![Steuerung](https://user-images.githubusercontent.com/100098226/178141355-a346a3fa-0fd2-4258-9501-9ed32905da23.PNG)
+![Steuerung](https://user-images.githubusercontent.com/100098226/178771850-ec815521-04f8-42ad-8d4c-3f1136d99656.PNG)
+
+Der Test beginnt mit dem stehenden Spieler im Level. Mit W/A/S/D oder den Pfeiltasten kann sich der Spieler in alle Richtungen bewegen. Mit I kann der Spieler sein Inventar einsehen und mit C den Skill Tree. Mit E kann der Spieler sowohl mit NPCs interagieren als auch Collectibles einsammeln. Ebenfalls lassen sich Dialoge mit dem Wiederholten drücken von E überspringen. Außerdem wird der Spieler vor jedem Kampf gefragt, ob er kämpfen oder fliehen möchte. Hier kann er eine der Optionen auswählen und diese mit E bestätigen. Im Kampf kann der Spieler sowohl in seinem Inventar, also auch zwischen den verschiedenen Attacken mit W/A/S/D oder den Pfeiltasten navigieren und jeweils mit E bestätigen. Wenn der Spieler verliert, bestätigt er im Busted-Screen, dass er das Spiel von vorne beginnen wird mit Enter. Wenn der Spieler den Kampf gewonnen hat, muss er seinen Sieg im Victory-Screen ebenfalls mit Enter bestätigen, um wieder im Level zu landen. Mit ESC pausiert der Spieler das Spiel und gelangt in das Menü, in welchem er in den Einstellungen verschiedene Optionen ändern und diese Mit Enter bestätigen kann. Der Test endet, nachdem der Spieler alle Steuerungsmöglichkeiten in verschiedenen Spielsituationen getestet hat und wieder im Level steht. 
+
 ### Augmentation
 ![Augmentation](https://user-images.githubusercontent.com/100098226/178141358-e2042ccb-54d8-41e8-8b84-d47e3409bf91.PNG)
+
+Wenn der Spieler genug Geld besitzt, kann er sich beim Dealer eine oder gleich mehrere Augmentationen kaufen und somit seine Verteidigung in Kämpfen erhöhen. Wenn der Spieler nicht genug Geld besitzt, muss er gegen Gegner kämpfen und den Kampf gewinnen, um als Belohnung mehr Geld zu erhalten. Der Test endet, wenn der Spieler im Besitz von allen (sechs) kaufbaren Augmentationen ist und diese im Gameplay sichtbar und im Kampf funktionsfähig sind.
+
 ### Waffen
 ![Weapons](https://user-images.githubusercontent.com/100098226/178141363-d06e0940-bd0a-4572-a1eb-f5df727e8e27.PNG)
+
+Der Test beginnt ab Level 1, wenn der Spieler weder eine Waffe noch Munition besitzt (Außer die „Punch-Gun“, die er bereits im Tutorial-Level erhalten hat). Hinter dem Bar-Tresen liegt die Cork-Gun, dessen Munition Kronkorken sind, die als Collectible im Spiel einsammelbar ist. Nun besitzt der Spieler die Punch-Gun, die keine Munition braucht und lediglich auf eine Anzahl an Attacken pro Kampf beschränkt ist. Außerdem besitzt er nun die Cork-Gun mit der Anzahl an Munition, die er im Level gefunden hat. Wenn er bereits die gesamte Munition in Kämpfen verbraucht hat, besitzt er zwar noch die Waffe, jedoch kann sie nicht mehr genutzt werden. Waffen können nicht gedroppt werden. Sind sie einmal im Inventar, bleiben sie dort, bis der Spieler stirbt. Im Rooftop-level erhält der Spieler noch zusätzlich die Laser-Gun. Diese hat ebenfalls wie die Punch-Gun keine Munition, lediglich eine beschränkte Attacken-Anzahl pro Fight.
+
 ### Items
 ![Items simpel](https://user-images.githubusercontent.com/100098226/178141366-26b97ca7-3c7c-4d63-a7ce-804fa664bd0d.PNG)
 ![Items detailliert](https://user-images.githubusercontent.com/100098226/178141368-950017c5-91af-4141-ae97-241478125e4a.PNG)
+
+Der Test beginnt indem der Spieler keine Items besitzt. Wenn er genügend Geld hat, kann er sich beim Barkeeper Heal-Items, einen Frisbee und eine Discobombe kaufen. Falls nicht genug Geld vorhanden ist, muss es sich durch einen oder mehrere gewonnene Kämpfe besorgt werden. Der Test endet, wenn der Spieler erfolgreich mindestens ein Heal-Item (Getränk), einen Frisbee und eine Discobombe kaufen konnte und diese nun in seinem Inventar sichtbar sind.
+
 ### UI und Einstellungen
 ![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178763187-205b14b9-b52b-4713-9d55-9c2e85b34107.png)
 ### Inventar
