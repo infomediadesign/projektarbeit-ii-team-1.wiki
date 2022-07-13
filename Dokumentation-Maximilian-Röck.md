@@ -123,3 +123,4 @@ Wie im Code kommentiert kann es zu Spielabstürzen kommen, wenn die Bedingungen 
 
 **Musik:**
 * Weitere Arbeit an dem begonnenen Track (08.07.) [~1,5h]
+* Fortsetzung des begonnenen Tracks, das womöglich als Boss-Theme genutzt werden wird (13.07.) [~3h]
