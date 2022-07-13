@@ -1,13 +1,13 @@
-## Testplanung
+## 1. Testplanung
 ![Testplan](https://user-images.githubusercontent.com/100098226/178142379-39c5dca9-ba90-4e01-9500-29a108c9bd2c.png)
-## Fragebögen
+## 2. Fragebögen
 Art Style Fragebogen mit Auswertung: 
 [Art Style Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095091/Art.Style.Ergebnisse.docx)
 
 Level Aufbau Fragebogen mit Auswertung:
 [Level 1 Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095099/Level.1.Ergebnisse.docx)
 
-## Test Flow Diagramme
+## 3. Test Flow Diagramme
 ### Game Path
 ![Game Path](https://user-images.githubusercontent.com/100098226/178141351-17eecb14-8a0d-4e6b-b0d9-e82729e57813.PNG)
 
@@ -45,26 +45,27 @@ Der Test beginnt indem der Spieler keine Items besitzt. Wenn er genügend Geld h
 ### Kampf
 ![Flow Diagramm Kampf allgemein](https://user-images.githubusercontent.com/100098226/178141473-0dbe511d-274d-4a78-924a-ded4ec2289c1.png)
 
-
-
-
 Ausgangssituation für den Test: der Spieler ist am Leben
 Wenn der Spieler mit einem Gegner interagiert, soll er noch die Möglichkeit haben zu fliehen, bevor er sich auf einen Kampf einlässt. Von hier aus existieren nur noch zwei Möglichkeiten: Der Spieler gewinnt den Kampf oder er verliert und fliegt auf.
+
 ### Offense Mechanik
 ![Offense Mechanik Flow Diagramm](https://user-images.githubusercontent.com/100098226/178141475-9b8817ea-cc4e-4488-8dbf-c369ab8b2bde.png)
 
 Nachdem sich der Spieler für einen Kampf mit dem Gegner entschieden hat, statt zu fliehen, wird in den Fightscreen gewechselt. Hier beginnt nun der Kampf. Der Spieler darf als erster angreifen und hat dabei eine Auswahl zwischen verschiedenen Angriffen, von denen er eine wählen kann. Alternativ kann sich der Spieler auch zunächst ein Item aus seinem Inventar aussuchen. Dies kann entweder Heal für sich selber oder ein weiteres Objekt sein, mit dem der Gegner angegriffen werden kann. Da der Griff ins Inventar als zusätzliche Bonusaktion gewertet wird, kann der Spieler anschließend noch mit einer normalen Attacke angreifen. Anschließend sollte sich der HP Wert des Gegners gemäß des Angriffs ändern. Nun ist der Gegner an der Reihe. Test zu Ende
+
 ### Offenseberechnung Player
 ![Offensberechnung Player](https://user-images.githubusercontent.com/100098226/178141478-1b6a74d7-88c6-4a56-9579-60ef244705a8.png)
 
 Der Test beginnt ab dem Punkt, an dem der Spieler im Kampf vor der Wahl steht, welche Attacke er gleich ausführen möchte oder ob er ein Item aus dem Inventar nutzen möchte. Dort steht ihm die Wahl zwischen einer Bombe, die den Gegner für eine Runde aussetzen lässt („stunned“), Heal oder eine zusätzliche Attacke, die dem Gegner Schaden einbringt. Nachdem der Spieler nun ein Item eingesetzt hat, ist ihm noch eine Attacke offen. Die Attacke kann der Spieler auch auswählen, wenn er sich gegen ein Item entschieden hat. Er hat eine Wahl zwischen maximal vier Attacken, die unterschiedlich viel Schaden machen. Jede Attacke hat pro Kampf eine festgelegte Einsatz-Anzahl. Somit muss sich der Spieler seine Angriffe und ihre Kombinationen gut überlegen. Nach der Attacke ändert sich der HP Wert des Gegners gemäß des Angriffs auf ihn. Jetzt ist der Gegner mit seiner Attacke an der Reihe.
+
 ### Offenseberechnung Enemie
 ![Offensberechnung Enemie](https://user-images.githubusercontent.com/100098226/178141480-6f5d373c-01f0-4afd-98b4-9ded6584a848.png)
 
 Der Angriff des Gegners besteht immer nur aus einer einer Attacke aus einer Auswahl von insgesamt drei Attacken. Diese laufen in einer zuvor bestimmten Reihenfolge ab. Wenn der Gegner nun eine Attacke auf den Spieler ausgeübt hat, erhält dieser den Schadenswert des Angriffs abzüglich seines eigenen Verteidigungswertes. Dieser Verteidigungswert wird vom Grad der Augmentation bestimmt. Je mehr Augmentationen der Spieler an sich trägt, desto höher wird seine Verteidigung.
 Beispiel: Angriff = 20		Verteidigung: 8 		Schaden: Angriff – Verteidigung = 20 – 8 = 12
 Anschließend darf der Spieler den Gegner angreifen. Dieser rundenbasierte Kampf läuft so lange weiter, bis entweder der Spieler oder der NPC kein Leben mehr und somit verloren hat.
-## Test Trees
+
+## 4. Test Trees
 ### Options
 ![Options](https://user-images.githubusercontent.com/100098226/178312362-049ef659-61d7-4848-9114-3abb8a9ea3ff.PNG)
 
@@ -95,7 +96,7 @@ Es existieren zwei verschiedene Shops. Im Item Shop lassen sich Heal-Items in Fo
 
 Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfen möchte. Im Kampf kann er entscheiden, ob er den Gegner direkt mit einer Waffe attackieren möchte oder zuerst im Inventar Heal nehmen möchte. Falls im Besitz, kann als Zusatzattacke de Frisbee oder die Bombe aus dem Inventar auf den Gegner geworfen werden. Anschließend hat er noch die Wahl zwischen seinen Attacken. Nun ist der Spieler mit seinem Angriff fertig und der Gegner ist an der Reihe, sofern dieser noch am Leben ist.
 
-## Kombinatorische Test-Tabellen
+## 5. Kombinatorische Test-Tabellen
 ### Game Options - paarweise kombinatorische Tabelle
 ![Options Paar-Tabelle](https://user-images.githubusercontent.com/100098226/178141665-61a0bce8-9796-41a6-9f08-d6787cc7774c.PNG)
 ### Tastenkombinationen - paarweise kombinatorische Tabelle
