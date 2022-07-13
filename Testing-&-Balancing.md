@@ -86,4 +86,6 @@ Anschließend darf der Spieler den Gegner angreifen. Dieser rundenbasierte Kampf
 ## Kombinatorische Test-Tabellen
 ### Game Options - paarweise kombinatorische Tabelle
 ![Options Paar-Tabelle](https://user-images.githubusercontent.com/100098226/178141665-61a0bce8-9796-41a6-9f08-d6787cc7774c.PNG)
+### Tastenkombinationen - paarweise kombinatorische Tabelle
+![Tastenkombination Paar Tabelle](https://user-images.githubusercontent.com/100348179/178779301-97dcb802-4342-42b6-bca0-4655bd4d4d5c.PNG)
 
