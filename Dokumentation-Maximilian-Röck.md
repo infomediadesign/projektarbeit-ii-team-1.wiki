@@ -100,19 +100,19 @@ Im Juni habe ich einige Features fertigstellen können, allerdings wurde meine A
 
 		// Closes dialogue when E is pressed while the final line is being displayed
 		if (IsKeyPressed(KEY_E) && lineCounter == this->rawDialogue.size() - 1)		// Possible source for game crashing bugs
-		{				                                                // (subscript out of range)													
+		{																			// (subscript out of range)
 			this->stopDialogue();
 		}
 		// Scrolls through dialogue when E is pressed and it's not the final line (failsafe for preventing crashes)
 		else if (IsKeyPressed(KEY_E) && lineCounter < this->rawDialogue.size() - 1)	// Possible source for game crashing bugs
-		{										// (subscript out of range)									
+		{																			// (subscript out of range)
 			this->lineCounter++;
 			this->charCounter = 0;
 			this->lineToDraw.clear();
 		}
 		// Loads the next character of the currently active line if the line is not already fully loaded
 		else if (charCounter < rawDialogue[lineCounter].size())						// Possible source for game crashing bugs
-		{												// (subscript out of range)							
+		{																			// (subscript out of range)
 
 			this->lineToDraw.push_back(lineToLoad[this->charCounter]);
 			charCounter++;
