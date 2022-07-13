@@ -93,7 +93,33 @@ Im Juni habe ich einige Features fertigstellen können, allerdings wurde meine A
 * Jede Methode, die mit Actors interagiert (bspw. player.interact und player.checkActorCollision) wurde aktualisiert, damit sie Smartpointer als Parameter akzeptieren, statt Objekte der Prop-Klasse und seiner Kinder. Dadurch können innerhalb dieser Methoden Werte des übergebenen Objekts per Referenz beeinflusst werden (05.07.) [~1h]
 * Implementierung eines Kollisionssystems für Spieler mit NPCs. Lösung: Die Kollisionsbox des NPCs wird in seine Kanten aufgeteilt (die technisch gesehen als sehr, sehr dünne Rechtecke definiert werden). Kollidiert der Spieler mit einer Kante, wird er an seine letzte Position zurückgesetzt und die jeweilige Richtungstaste, beispielsweise "W", wenn der Spieler mit der unteren Kante kollidiert, wird durch ein Attribut der Player-Klasse gesperrt. Zuvor wurden die Bewegungstasten nicht gesperrt, sondern der Spieler wurde nur auf einer Koordinatenachse an die Kollisionskante zurückgesetzt (bspw. wurde nur die x-Achse angepasst, wenn der Spieler mit der linken Kante kollidierte). Diese Methode erlaubte Clipping, wenn zwei Bewegungstasten gleichzeitig gedrückt wurden, also wurde der Code verworfen und durch die oben genannte Methode ersetzt, die fehlerrobuster ist. (05.07.) [~3h]
 * Erster Versuch ein Dialogsystem zu implementieren. Erster Lösungsansatz: Es wird eine Dialogmanager-Klasse implementiert. NPCs besitzen ein Attribut "dialogue", welches ein Vektor ist, der Strings beinhaltet. Jede Zelle dieses Vektors (also jeder String) beinhaltet eine Zeile des gesamten Dialogs des NPCs. Der Vektor stellt also die Gesamtheit aller Zeilen Dialog des NPCs dar. Im Programm sollte die auszugebende Zeile Zeichen für Zeichen in einen Char-Array geladen werden. Zunächst soll dieser Array unvollständig mit der Dialogzeile beladen werden und in weiteren Iterationen der Haupt-Update() Funktion immer mehr Zeichen enthalten, damit die Textzeile nicht sofort in seiner Gänze auf dem Bildschirm erscheint, sondern sich nach und nach "aufbaut". Die Größe des Char-Arrays wurde mithilfe einer Konstante auf 200 gesetzt, damit er genug Platz für eine Zeile Text bietet. Weiterhin wurde per Makro ein Zeichen definiert, das das Ende einer Zeile definierte. Vor Berechnung der Ausgabe wurde der Array mit diesem Zeichen gefüllt, um die Zeile zu "leeren". Ich verwarf jedoch die Idee, einen Char-Array zu verwenden, da mir während der Implementierung dieses Plans auffiel, dass mein Code bei Verwendung eines Strings statt eines Char-Arrays um viele Zeilen gekürzt werden könnte, zum Beispiel, weil man einen String sehr einfach dynamisch setzen kann. Momentan stehe ich jedoch vor einem anderen Problem, für das ich noch keine direkte Lösung parat habe (string subscript out of range). Sollte ich keine andere Lösung finden, werde ich zu meinem vorherigen Lösungsansatz zurückkehren und den String auf eine feste Länge setzen, da dieser zumindest in der Theorie funktioniert. (06.07.) [~4h] 
-* Ich konnte das oben genannte Problem beim Dialogsystem lösen. Am wichtigsten war hierfür die Erkenntnis, dass Strings doch nicht wie gedacht absolut beliebig ihre Größe verändern können. Nachdem ich mich eine Zeit lang mit dem new-Operator und diversen Arten von Pointern auseinandergesetzt habe, beschloss ich, mich mehr in C++-Strings einzulesen. Dadurch habe ich begriffen, dass sich Strings und Vektoren in ihrer Funktion und ihren Methoden stark ähneln. Statt die Größe des Strings fest zu setzen, wie ich es mit einem Char-Array getan hätte, konnte ich einzelne Zeichen mit .push_back() zum Text hinzufügen, was es bspw. unnötig machte, den String jedes mal vollständig zu überschreiben, wenn ein neues Zeichen gesetzt wurde. Somit konnte ich fast alle meine Probleme bezüglich des Dialogsystems lösen und die Implementierung fast abschließen. (08.07.) [~2h]
+* Ich konnte das oben genannte Problem beim Dialogsystem lösen. Am wichtigsten war hierfür die Erkenntnis, dass Strings doch nicht wie gedacht absolut beliebig ihre Größe verändern können. Nachdem ich mich eine Zeit lang mit dem new-Operator und diversen Arten von Pointern auseinandergesetzt habe, beschloss ich, mich mehr in C++-Strings einzulesen. Dadurch habe ich begriffen, dass sich Strings und Vektoren in ihrer Funktion und ihren Methoden stark ähneln. Statt die Größe des Strings fest zu setzen, wie ich es mit einem Char-Array getan hätte, konnte ich einzelne Zeichen mit .push_back() zum Text hinzufügen, was es bspw. unnötig machte, den String jedes mal vollständig zu überschreiben, wenn ein neues Zeichen gesetzt wurde. Somit konnte ich fast alle meine Probleme bezüglich des Dialogsystems lösen und die Implementierung fast abschließen. Es folgt ein Code-Snippet der playDialogue()-Funktion, die sich innerhalb der Update()-Methode befindet und dadurch jeden Frame ausgeführt wird.
+`if (this->dialoguePlaying == true)
+	{
+        std::string lineToLoad = this->rawDialogue[this->lineCounter];
+
+		// Closes dialogue when E is pressed while the final line is being displayed
+		if (IsKeyPressed(KEY_E) && lineCounter == this->rawDialogue.size() - 1)		// Possible source for game crashing bugs
+		{				                                                // (subscript out of range)													
+			this->stopDialogue();
+		}
+		// Scrolls through dialogue when E is pressed and it's not the final line (failsafe for preventing crashes)
+		else if (IsKeyPressed(KEY_E) && lineCounter < this->rawDialogue.size() - 1)	// Possible source for game crashing bugs
+		{										// (subscript out of range)									
+			this->lineCounter++;
+			this->charCounter = 0;
+			this->lineToDraw.clear();
+		}
+		// Loads the next character of the currently active line if the line is not already fully loaded
+		else if (charCounter < rawDialogue[lineCounter].size())						// Possible source for game crashing bugs
+		{												// (subscript out of range)							
+
+			this->lineToDraw.push_back(lineToLoad[this->charCounter]);
+			charCounter++;
+		}
+	}`
+Wie im Code kommentiert kann es zu Spielabstürzen kommen, wenn die Bedingungen der Verzweigungen nicht vorsichtig programmiert wurden, da leicht Zellen des Vektors rawDialogue bzw. des Strings lineToLoad angesprochen werden können, die nicht existieren. Bei diversen Tests hat mein Code keine Spielabstürze produziert, allerdings habe ich mir die kritischen Stellen dennoch mit Kommentaren markiert, um eine mögliche zukünftige Fehlersuche nach einem Spielabsturz zu erleichtern.(08.07.) [~2h]
+* Visuelle Elemente wie z.B. ein Dialogfenster wurden hinzugefügt, wodurch das Dialogsystem fast alle eingeplanten Features beinhaltet. Lediglich beim Bestimmen der Schriftart gibt es Probleme, was jedoch mit etwas mehr Recherche zur Raylib sicherlich gelöst werden kann. (13.07.) [~3h]
 
 **Musik:**
 * Weitere Arbeit an dem begonnenen Track (08.07.) [~1,5h]
