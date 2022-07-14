@@ -37,7 +37,7 @@ Der Test beginnt indem der Spieler keine Items besitzt. Wenn er genügend Geld h
 ### UI und Einstellungen
 ![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178763187-205b14b9-b52b-4713-9d55-9c2e85b34107.png)
 ### Inventar
-![Inventar](https://user-images.githubusercontent.com/100348179/178499859-2cba70b8-7976-4139-8008-f67a44ad7181.png)
+![Inventar](https://user-images.githubusercontent.com/100348179/178980522-f7334ac1-59c9-4a32-af90-29382cc73e9a.png)
 ### Game Path von Tutorial Level bis Rooftop Level
 ![Game Path Komplett](https://user-images.githubusercontent.com/100348179/178769127-a961048e-bc69-4699-ac85-1f477dc74db4.png)
 ### Kampfsystem
