@@ -36,12 +36,24 @@ Der Test beginnt indem der Spieler keine Items besitzt. Wenn er genügend Geld h
 
 ### UI und Einstellungen
 ![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178763187-205b14b9-b52b-4713-9d55-9c2e85b34107.png)
+
+Der Test beginnt mit dem Starten des Spiels, welcher unmittelbar zum Home-Screen führt. Von da aus ist der Spieler in der Lage, zu den Optionen zu navigieren, um dort die Lautstärke der Musik, der Soundeffekte (SFX) und die Helligkeit des Spiels auf einer Skala von 0 – 100 anzupassen. Ebenfalls kann der Vollbildmodus ein oder ausgeschaltet werden. Navigiert der Spieler zurück zum Home-Screen, kann er sich nun auch die Credits aufrufen, um sich die Namen der an der Entwicklung des Spiels beteiligten anzusehen. Verlässt der Spieler die Credits, landet er wieder auf dem Home-Screen, wo er auch eine Spielrunde starten kann. Im Spiel angekommen kann er auf weitere Interfaces zugreifen wie das Spielerinventar dem Spieler Skill Tree, dem Shop Screen durch Besuch bei einem Händler und dem Fight Screen, welcher erst durch einen initiierten Kampf zugänglich ist. Im Fight Screen kann nun auf die Angriffsmöglichkeiten zugegriffen werden, auf die Flucht Option und auf das Spielerinventar. Wird der Kampf gewonnen oder verloren, bringt den Spieler wieder zum Roaming Screen, von wo er dann zugriff auf das Spielmenü und somit auch wieder Zugriff auf die Einstellungen hat. Der Test endet, wenn der Spieler erfolgreich eine Einstellungen ändern konnte, einen Namen der beteiligten Entwickler nennen kann, ein Item im Spiel gekauft hat, einen Kampf bestritten hat und am Ende das Spiel über die "Exit"-Option verlässt.
+
 ### Inventar
 ![Inventar](https://user-images.githubusercontent.com/100348179/178980522-f7334ac1-59c9-4a32-af90-29382cc73e9a.png)
+
+Der Test beginnt, wenn der Spieler innerhalb des Spiels die „I“-Taste drückt und sein leeres Inventar damit öffnet. Das Inventar ist leer, weil der Spieler keine Munition aufgesammelt hat oder kein Item gekauft hat. Um Ersteres zu erlangen, muss er Munition im Level, in dem er sich befindet, finden und aufsammeln. Um Zweiteres zu erlangen, muss er sich zu einem Barkeeper NPC begeben und dort mit der In-Game-Währung „CyBucks“ ein Item kaufen. Der Test endet, wenn der Spieler Munition gefunden hat und ein Item erwerben konnte und mit der „ESC“-Taste das Inventar wieder verlässt.
+
 ### Game Path von Tutorial Level bis Rooftop Level
 ![Game Path Komplett](https://user-images.githubusercontent.com/100348179/178769127-a961048e-bc69-4699-ac85-1f477dc74db4.png)
+
+Der Test beginnt, wenn der Spieler das Spiel startet und eine Spielrunde initiiert. Dabei muss er das Tutorial Level durchlaufen, um anschließend in das erste Level, dem „Floor 1“ zu gelangen. Durch Erkundung und bestreiten von Kämpfen kann der Spieler nun entweder gegen den zwischen Boss von „Floor 1“ kämpfen oder durch das Sammeln der entsprechenden Collectibles den Pfad zum VIP-Room freischalten, um so dann zum nächsten Level, dem „Rooftop“ zu gelangen. Dort angekommen muss der Spieler durch Kämpfe an weiteren Gegnern vorbei und sich dem letzten Boss dem „Gang Boss“ entgegenstellen. Wird dieser besiegt, erfährt der Spieler den letzten Teil der Spielgeschichte und wird anschließen zu den Credits geführt. Nach Abschluss oder verlassen der Credits landet der Spieler wieder im Home-Screen. Der Test endet, wenn der Spieler das Spiel einmal bis zu den Credits durchgespielt hat.
+
 ### Kampfsystem
 ![Kampfsystem](https://user-images.githubusercontent.com/100348179/178525828-0f9abb72-cafe-45f1-9cfd-a27cb3ba2313.png)
+
+Der Test beginnt, wenn der Spieler in einen Kampf mit einem entsprechenden NPC gerät. Der Spieler landet im Kampf Screen, indem er den Spielercharakter und gegenüber den NPC sieht. Des Weiteren sind die verschiedenen Angriffsmöglichkeiten zu sehen sowie die Inventaroption und die „Flee“-Option. Der Spieler kann nun eine Attacke auswählen, mit der er angreift oder er wählt ein Item aus, welches er vorher einsetzen möchte. Wird der Schaden der Attacke dem Leben des NPC abgezogen, hat der Spieler die Möglichkeit, ein Item einzusetzen, wenn er es vor dem Angriff nicht bereits getan hat. Nach der Schadensverrechnung ist der NPC mit Angreifen an der Reihe. Hierbei findet die Auswahl der Attacken in einer vordefinierten Reihenfolge statt. Wird dem Spieler das Schaden der NPC Attacke verrechnet, endet der Zug des NPC und der Spieler ist wieder am Zug. Der Test endet, wenn der Spieler einen Kampf bestreitet, dabei mindestens eine Attacke auswählt, ein Item einsetzt und Schaden vom NPC erhält unabhängig davon, ob der Kampf gewonnen oder verloren wird.
+
 ### Kampf
 ![Flow Diagramm Kampf allgemein](https://user-images.githubusercontent.com/100098226/178141473-0dbe511d-274d-4a78-924a-ded4ec2289c1.png)
 
