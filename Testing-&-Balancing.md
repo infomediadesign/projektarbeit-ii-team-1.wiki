@@ -113,4 +113,7 @@ Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfe
 ![Options Paar-Tabelle](https://user-images.githubusercontent.com/100098226/178141665-61a0bce8-9796-41a6-9f08-d6787cc7774c.PNG)
 ### Tastenkombinationen - paarweise kombinatorische Tabelle
 ![Tastenkombination Paar Tabelle](https://user-images.githubusercontent.com/100348179/178779301-97dcb802-4342-42b6-bca0-4655bd4d4d5c.PNG)
+### Kampf aus Player Perspektive - paarweise kombinatorische Tabelle
+![Kampf Player Paar Tabelle](https://user-images.githubusercontent.com/100348179/179215006-e5fac081-f1a9-4ed8-a7b4-3965d41fa8f7.PNG)
+
 
