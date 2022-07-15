@@ -117,4 +117,10 @@ Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfe
 ### Kampf aus Player Perspektive - paarweise kombinatorische Tabelle
 ![Kampf Player Paar Tabelle](https://user-images.githubusercontent.com/100348179/179215006-e5fac081-f1a9-4ed8-a7b4-3965d41fa8f7.PNG)
 
+## 6. Balancing
+### Belohnungen für gewonnene Kämpfe
+![Belohnungen für gewonnene Fights](https://user-images.githubusercontent.com/100098226/179238960-0ab09894-d354-4caf-98ac-cf75c49dcea4.PNG)
+
+### Kosten (Item-Shop & Dealer-Shop)
+![Kosten](https://user-images.githubusercontent.com/100098226/179239096-a1a207be-6989-444c-bf25-3dac410d7b00.PNG)
 
