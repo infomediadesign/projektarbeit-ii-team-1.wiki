@@ -1,5 +1,5 @@
 ## 1. Testplanung
-![Testplan](https://user-images.githubusercontent.com/100098226/179230334-77e1b701-b0dc-404a-9069-84da6a426fba.png)
+![Testplan](https://user-images.githubusercontent.com/100098226/179250486-c59ce1ee-8324-4045-9b24-85c5aa578a86.png)
 
 ## 2. Fragebögen
 Art Style Fragebogen mit Auswertung: 
