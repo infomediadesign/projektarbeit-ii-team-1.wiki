@@ -1,5 +1,6 @@
 ## 1. Testplanung
-![Testplan](https://user-images.githubusercontent.com/100098226/178142379-39c5dca9-ba90-4e01-9500-29a108c9bd2c.png)
+![Testplan](https://user-images.githubusercontent.com/100098226/179230334-77e1b701-b0dc-404a-9069-84da6a426fba.png)
+
 ## 2. Fragebögen
 Art Style Fragebogen mit Auswertung: 
 [Art Style Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095091/Art.Style.Ergebnisse.docx)
