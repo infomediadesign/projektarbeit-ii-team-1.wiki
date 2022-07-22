@@ -150,6 +150,6 @@ Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfe
 ### 11.8 Kostenberechnung - Belohnungen für gewonnene Kämpfe (Leah Berner)
 ![Belohnungen für gewonnene Fights](https://user-images.githubusercontent.com/100098226/179238960-0ab09894-d354-4caf-98ac-cf75c49dcea4.PNG)
 
-
+### 11.9 Balancing - Kampfsystem
 
 
