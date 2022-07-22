@@ -1,11 +1,11 @@
 ## 1. Testplanung
 ![Testplan](https://user-images.githubusercontent.com/100098226/179250486-c59ce1ee-8324-4045-9b24-85c5aa578a86.png)
 
-## 2. Art Style
+## 2. Art Style (Leah Berner)
 ### Art Style Fragebogen mit Auswertung: 
 [Art Style Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095091/Art.Style.Ergebnisse.docx)
 
-## 3. Level 1
+## 3. Level 1 (Leah Berner)
 ### Level Aufbau Fragebogen mit Auswertung:
 [Level 1 Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095099/Level.1.Ergebnisse.docx)
 
@@ -16,9 +16,10 @@ Der Test beginnt nachdem der Spieler das Level betreten hat, kann er den zugäng
 
 ### Test Tree - Game Path
 ![Game Path](https://user-images.githubusercontent.com/100098226/178312966-67e513b4-d722-400f-8742-21912f174d85.PNG)
+
 Der „normale“ Weg des Spielers durch das erste Level beginnt am Eingang des Clubs und endet mit dem Kampf gegen den Türsteher, um in das nächste Level zu gelangen. Wenn der Spieler den Kampf gegen der Türsteher umgehen möchte, kann er sich durch verschiedene Collectibles Zugang zu dem VIP-Raum verschaffen. Hier muss er lediglich gegen einen schwächeren Gegner kämpfen und kann anschließend direkt in das nächste Level gehen.
 
-## 4.Items
+## 4.Items (Leah Berner)
 ### Test Flow Diagramm - Items
 ![Items simpel](https://user-images.githubusercontent.com/100098226/178141366-26b97ca7-3c7c-4d63-a7ce-804fa664bd0d.PNG)
 ![Items detailliert](https://user-images.githubusercontent.com/100098226/178141368-950017c5-91af-4141-ae97-241478125e4a.PNG)
@@ -30,12 +31,12 @@ Der Test beginnt indem der Spieler keine Items besitzt. Wenn er genügend Geld h
 
 Es existieren zwei verschiedene Shops. Im Item Shop lassen sich Heal-Items in Form von Getränken kaufen. Außerdem kann sich der Spieler hier für die Kämpfe Frisbees und Discobomben zulegen. Beides sind einmalige Angriffe. Der Frisbee gibt dem Gegner Schaden als zusätzlichen Angriff und die Bombe stunned den Gegner, sodass dieser für eine Runde nicht angreifen kann. Im Dealer-Shop lassen sich zwei unterschiedliche Dinge erwerben. Zum einen die Augmentationen und zum anderen kann sich hier der Spieler jede Waffe, die in seinem Besitz ist, einmal upgraden lassen, um den Schaden zu erhöhen. Darunter fällt die Punch-Gun, die Cork-Gun und die Laser-Gun.
 
-### Kostenberechnung - Items
+### Kostenberechnung - Items 
 
 ### Balancing - Kosten (Item-Shop & Dealer-Shop)
 ![Kosten](https://user-images.githubusercontent.com/100098226/179239096-a1a207be-6989-444c-bf25-3dac410d7b00.PNG)
 
-## 5. Waffen
+## 5. Waffen (Leah Berner)
 ### Test Flow Diagramm - Waffen
 ![Weapons](https://user-images.githubusercontent.com/100098226/178141363-d06e0940-bd0a-4572-a1eb-f5df727e8e27.PNG)
 
@@ -48,7 +49,7 @@ Der Test Tree für die Waffen im Spiel werden unter 4. Items/ Test Tree - buyabl
 
 ### Balancing - Waffen
 
-## 6.Augmentationen
+## 6.Augmentationen (Leah Berner)
 ### Test Flow Diagramm - Augmentation
 ![Augmentation](https://user-images.githubusercontent.com/100098226/178141358-e2042ccb-54d8-41e8-8b84-d47e3409bf91.PNG)
 
@@ -57,13 +58,13 @@ Wenn der Spieler genug Geld besitzt, kann er sich beim Dealer eine oder gleich m
 ### Test Tree - Augmentationen
 ![Player](https://user-images.githubusercontent.com/100098226/178312919-06758113-276d-4471-8b70-6cf463df2b0b.PNG)
 
-Die Spielerfigur „Reece Carver“ kann sowohl optisch als Man als auch als Frau auftreten. Beide Körper lassen sich gleichermaßen augmentieren, beginnend mit dem linken Arm und endend mit dem rechten Auge. Nach jedem verlorenen Kampf beginnt der Spieler in dem jeweils anderen Körper erneut und verliert alle bereits erworbenen Augmentationen.
+Die Spielerfigur „Reese Carver“ kann sowohl optisch als Man als auch als Frau auftreten. Beide Körper lassen sich gleichermaßen augmentieren, beginnend mit dem linken Arm und endend mit dem rechten Auge. Nach jedem verlorenen Kampf beginnt der Spieler in dem jeweils anderen Körper erneut und verliert alle bereits erworbenen Augmentationen.
 
 ### Kostenberechnung - Augmentationen
 
 ### Balancing - Augmentationen
 
-## 7. UI
+## 7. UI (Marko Lapadatovic)
 ### Fragebogen UI mit Auswertung:
 
 ### Test Flow Diagramm - UI und Einstellungen
@@ -84,69 +85,69 @@ In den Optionen lässt sich der Grad der Helligkeit und beim Sound die Lautstär
 ### paarweise kombinatorische Tabelle - Einstellungen (Marko Lapadatovic)
 ![Options Paar-Tabelle](https://user-images.githubusercontent.com/100098226/178141665-61a0bce8-9796-41a6-9f08-d6787cc7774c.PNG)
 
-## 8. Tutorial-Level
+## 8. Tutorial-Level (Marko Lapadatovic)
 ### Fragebogen Tutorial-Level mit Auswertung:
 
-## 9. Prototyp
-### Test Flow Diagramm - Steuerung
+## 9. Prototyp 
+### Test Flow Diagramm - Steuerung (Leah Berner)
 ![Steuerung](https://user-images.githubusercontent.com/100098226/178771850-ec815521-04f8-42ad-8d4c-3f1136d99656.PNG)
 
 Der Test beginnt mit dem stehenden Spieler im Level. Mit W/A/S/D oder den Pfeiltasten kann sich der Spieler in alle Richtungen bewegen. Mit I kann der Spieler sein Inventar einsehen und mit C den Skill Tree. Mit E kann der Spieler sowohl mit NPCs interagieren als auch Collectibles einsammeln. Ebenfalls lassen sich Dialoge mit dem Wiederholten drücken von E überspringen. Außerdem wird der Spieler vor jedem Kampf gefragt, ob er kämpfen oder fliehen möchte. Hier kann er eine der Optionen auswählen und diese mit E bestätigen. Im Kampf kann der Spieler sowohl in seinem Inventar, also auch zwischen den verschiedenen Attacken mit W/A/S/D oder den Pfeiltasten navigieren und jeweils mit E bestätigen. Wenn der Spieler verliert, bestätigt er im Busted-Screen, dass er das Spiel von vorne beginnen wird mit Enter. Wenn der Spieler den Kampf gewonnen hat, muss er seinen Sieg im Victory-Screen ebenfalls mit Enter bestätigen, um wieder im Level zu landen. Mit ESC pausiert der Spieler das Spiel und gelangt in das Menü, in welchem er in den Einstellungen verschiedene Optionen ändern und diese Mit Enter bestätigen kann. Der Test endet, nachdem der Spieler alle Steuerungsmöglichkeiten in verschiedenen Spielsituationen getestet hat und wieder im Level steht. 
 
-### Test Flow Diagramm - Inventar
+### Test Flow Diagramm - Inventar (Marko Lapadatovic)
 ![Inventar](https://user-images.githubusercontent.com/100348179/178980522-f7334ac1-59c9-4a32-af90-29382cc73e9a.png)
 
 Der Test beginnt, wenn der Spieler innerhalb des Spiels die „I“-Taste drückt und sein leeres Inventar damit öffnet. Das Inventar ist leer, weil der Spieler keine Munition aufgesammelt hat oder kein Item gekauft hat. Um Ersteres zu erlangen, muss er Munition im Level, in dem er sich befindet, finden und aufsammeln. Um Zweiteres zu erlangen, muss er sich zu einem Barkeeper NPC begeben und dort mit der In-Game-Währung „CyBucks“ ein Item kaufen. Der Test endet, wenn der Spieler Munition gefunden hat und ein Item erwerben konnte und mit der „ESC“-Taste das Inventar wieder verlässt.
 
-### Test Flow Diagramm - Game Path gesamtes Spiel
+### Test Flow Diagramm - Game Path gesamtes Spiel (Marko Lapadatovic)
 ![Game Path Komplett](https://user-images.githubusercontent.com/100348179/178769127-a961048e-bc69-4699-ac85-1f477dc74db4.png)
 
 Der Test beginnt, wenn der Spieler das Spiel startet und eine Spielrunde initiiert. Dabei muss er das Tutorial Level durchlaufen, um anschließend in das erste Level, dem „Floor 1“ zu gelangen. Durch Erkundung und bestreiten von Kämpfen kann der Spieler nun entweder gegen den zwischen Boss von „Floor 1“ kämpfen oder durch das Sammeln der entsprechenden Collectibles den Pfad zum VIP-Room freischalten, um so dann zum nächsten Level, dem „Rooftop“ zu gelangen. Dort angekommen muss der Spieler durch Kämpfe an weiteren Gegnern vorbei und sich dem letzten Boss dem „Gang Boss“ entgegenstellen. Wird dieser besiegt, erfährt der Spieler den letzten Teil der Spielgeschichte und wird anschließen zu den Credits geführt. Nach Abschluss oder verlassen der Credits landet der Spieler wieder im Home-Screen. Der Test endet, wenn der Spieler das Spiel einmal bis zu den Credits durchgespielt hat.
 
-### paarweise kombinatorische Tabelle - Tastenkombinationen 
+### paarweise kombinatorische Tabelle - Tastenkombinationen (Marko Lapadatovic)
 ![Tastenkombination Paar Tabelle](https://user-images.githubusercontent.com/100348179/178779301-97dcb802-4342-42b6-bca0-4655bd4d4d5c.PNG)
 
-## 10. Story + Dialoge
+## 10. Story + Dialoge (Marko Lapadatovic)
 ### Fragebogen Story + Dialoge mit Auswertung:
 
-## 11. Kampfsystem
-### Test Flow Diagramm - Kampfsystem
+## 11. Kampfsystem (Marko Lapadatovic)+(Leah Berner)
+### Test Flow Diagramm - Kampfsystem (Marko Lapadatovic)
 ![Kampfsystem](https://user-images.githubusercontent.com/100348179/180026050-384045de-f2da-4275-bf54-809c02f58e57.png)
 
 Der Test beginnt, wenn der Spieler in einen Kampf mit einem entsprechenden NPC gerät. Der Spieler landet im Kampf Screen, indem er den Spielercharakter und gegenüber den NPC sieht. Des Weiteren sind die verschiedenen Angriffsmöglichkeiten zu sehen sowie die Inventaroption und die „Flee“-Option. Der Spieler kann nun eine Attacke auswählen, mit der er angreift oder er wählt ein Item aus, welches er vorher einsetzen möchte. Nun wird der Schaden der Attacke dem Leben des NPC abgezogen. Nach der Schadensverrechnung ist der NPC mit Angreifen an der Reihe. Hierbei findet die Auswahl der Attacken in einer vordefinierten Reihenfolge statt. Wird dem Spieler das Schaden der NPC Attacke verrechnet, endet der Zug des NPC und der Spieler ist wieder am Zug. Der Test endet, wenn der Spieler einen Kampf bestreitet, dabei mindestens eine Attacke auswählt, ein Item einsetzt und Schaden vom NPC erhält unabhängig davon, ob der Kampf gewonnen oder verloren wird.
 
-### Test Flow Diagramm - Kampf
+### Test Flow Diagramm - Kampf (Leah Berner)
 ![Flow Diagramm Kampf allgemein](https://user-images.githubusercontent.com/100098226/178141473-0dbe511d-274d-4a78-924a-ded4ec2289c1.png)
 
 Ausgangssituation für den Test: der Spieler ist am Leben
 Wenn der Spieler mit einem Gegner interagiert, soll er noch die Möglichkeit haben zu fliehen, bevor er sich auf einen Kampf einlässt. Von hier aus existieren nur noch zwei Möglichkeiten: Der Spieler gewinnt den Kampf oder er verliert und fliegt auf.
 
-### Test Flow Diagramm - Offense Mechanik
+### Test Flow Diagramm - Offense Mechanik (Marko Lapadatovic)+(Leah Berner)
 ![Offense Mechanik Flow Diagramm](https://user-images.githubusercontent.com/100098226/178141475-9b8817ea-cc4e-4488-8dbf-c369ab8b2bde.png)
 
 Nachdem sich der Spieler für einen Kampf mit dem Gegner entschieden hat, statt zu fliehen, wird in den Fightscreen gewechselt. Hier beginnt nun der Kampf. Der Spieler darf als erster angreifen und hat dabei eine Auswahl zwischen verschiedenen Angriffen, von denen er eine wählen kann. Alternativ kann sich der Spieler auch zunächst ein Item aus seinem Inventar aussuchen. Dies kann entweder Heal für sich selber oder ein weiteres Objekt sein, mit dem der Gegner angegriffen werden kann. Da der Griff ins Inventar als zusätzliche Bonusaktion gewertet wird, kann der Spieler anschließend noch mit einer normalen Attacke angreifen. Anschließend sollte sich der HP Wert des Gegners gemäß des Angriffs ändern. Nun ist der Gegner an der Reihe. Test zu Ende
 
-### Test Flow Diagramm - Offenseberechnung Player
+### Test Flow Diagramm - Offenseberechnung Player (Marko Lapadatovic)+(Leah Berner)
 ![Offensberechnung Player](https://user-images.githubusercontent.com/100098226/178141478-1b6a74d7-88c6-4a56-9579-60ef244705a8.png)
 
 Der Test beginnt ab dem Punkt, an dem der Spieler im Kampf vor der Wahl steht, welche Attacke er gleich ausführen möchte oder ob er ein Item aus dem Inventar nutzen möchte. Dort steht ihm die Wahl zwischen einer Bombe, die den Gegner für eine Runde aussetzen lässt („stunned“), Heal oder eine zusätzliche Attacke, die dem Gegner Schaden einbringt. Nachdem der Spieler nun ein Item eingesetzt hat, ist ihm noch eine Attacke offen. Die Attacke kann der Spieler auch auswählen, wenn er sich gegen ein Item entschieden hat. Er hat eine Wahl zwischen maximal vier Attacken, die unterschiedlich viel Schaden machen. Jede Attacke hat pro Kampf eine festgelegte Einsatz-Anzahl. Somit muss sich der Spieler seine Angriffe und ihre Kombinationen gut überlegen. Nach der Attacke ändert sich der HP Wert des Gegners gemäß des Angriffs auf ihn. Jetzt ist der Gegner mit seiner Attacke an der Reihe.
 
-### Test Flow Diagramm - Offenseberechnung Enemie
+### Test Flow Diagramm - Offenseberechnung Enemie (Marko Lapadatovic)+(Leah Berner)
 ![Offensberechnung Enemie](https://user-images.githubusercontent.com/100098226/178141480-6f5d373c-01f0-4afd-98b4-9ded6584a848.png)
 
 Der Angriff des Gegners besteht immer nur aus einer einer Attacke aus einer Auswahl von insgesamt drei Attacken. Diese laufen in einer zuvor bestimmten Reihenfolge ab. Wenn der Gegner nun eine Attacke auf den Spieler ausgeübt hat, erhält dieser den Schadenswert des Angriffs abzüglich seines eigenen Verteidigungswertes. Dieser Verteidigungswert wird vom Grad der Augmentation bestimmt. Je mehr Augmentationen der Spieler an sich trägt, desto höher wird seine Verteidigung.
 Beispiel: Angriff = 20		Verteidigung: 8 		Schaden: Angriff – Verteidigung = 20 – 8 = 12
 Anschließend darf der Spieler den Gegner angreifen. Dieser rundenbasierte Kampf läuft so lange weiter, bis entweder der Spieler oder der NPC kein Leben mehr und somit verloren hat.
 
-### Test Tree - Battle
+### Test Tree - Battle (Leah Berner)
 ![battle](https://user-images.githubusercontent.com/100098226/178312452-355aa196-04a5-490a-95d4-7e90da543358.PNG)
 
 Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfen möchte. Im Kampf kann er entscheiden, ob er den Gegner direkt mit einer Waffe attackieren möchte oder zuerst im Inventar Heal nehmen möchte. Falls im Besitz, kann als Zusatzattacke de Frisbee oder die Bombe aus dem Inventar auf den Gegner geworfen werden. Anschließend hat er noch die Wahl zwischen seinen Attacken. Nun ist der Spieler mit seinem Angriff fertig und der Gegner ist an der Reihe, sofern dieser noch am Leben ist.
 
-### paarweise kombinatorische Tabelle - Kampf aus Player Perspektive
+### paarweise kombinatorische Tabelle - Kampf aus Player Perspektive (Marko Lapadatovic)
 ![Kampf Player Paar Tabelle](https://user-images.githubusercontent.com/100348179/179215006-e5fac081-f1a9-4ed8-a7b4-3965d41fa8f7.PNG)
 
-### Kostenberechnung - Belohnungen für gewonnene Kämpfe
+### Kostenberechnung - Belohnungen für gewonnene Kämpfe (Leah Berner)
 ![Belohnungen für gewonnene Fights](https://user-images.githubusercontent.com/100098226/179238960-0ab09894-d354-4caf-98ac-cf75c49dcea4.PNG)
 
 
