@@ -2,12 +2,61 @@
 ![Testplan](https://user-images.githubusercontent.com/100098226/179250486-c59ce1ee-8324-4045-9b24-85c5aa578a86.png)
 
 ## 2. Art Style (Leah Berner)
-### 2.1 Art Style Fragebogen mit Auswertung: 
-[Art Style Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095091/Art.Style.Ergebnisse.docx)
+### 2.1 Art Style Fragebogen: 
+Sway-Seite: https://sway.office.com/DS7maqaTKhBfFjfC?ref=Link
+Fragebogen: https://forms.office.com/r/L9rA0hsEvL
+Ergebnisse: [Art Style Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095091/Art.Style.Ergebnisse.docx)
+### 2.2 Auswertung
+**Environment:**
+Positiv:
+* Die Tester waren weitgehend zufrieden mit der Optik der Tiles
+Verbesserungsbedürftig:
+* Die Farbgebung des Bodens sticht zu sehr ins Auge
+* Die Perspektive vereinzelter Möbelstücke (z.B. DJ Pult) ist inkorrekt, da diese mehr in einer Seitenansicht statt Topdown gepixelt wurden
+**Charaktere:**
+Positiv:
+* Die einzelnen Charaktere sind jeweils gut erkennbar und voneinander zu unterscheiden
+* Sie heben sich vom Hintergrund ab, statt mit ihm durch die Farben zu verschmelzen
+Verbesserungsbedürftig:
+* Die Seitenansicht der Charaktere passt optisch weniger zur Frontansicht, da die Nase für diese Perspektive zu tief und der Haaransatz zu hoch sitzt
+* Die Punk Frisur des männlichen Hauptcharakters sieht in der Seitenansicht perspektivisch nicht stimmig aus
+**Animationen:**
+Positiv:
+* Der Walkcycle sowohl des männlichen als auch des weiblichen Spielercharakters wirken auf die Tester natürlich
+* Die Idle-Animationen der Charaktere sind etwas zu eklatant, wurden jedoch noch als natürlich eingestuft
+* Das Ziel / die Art  jeder Attacke ist erkennbar, ebenso wie die entsprechende Reaktion der angegriffenen Figur
+* Alle Animationen werden als flüssige Bewegungen wahrgenommen
+Verbesserungswürdig:
+* Die Angriffs-Animationen wirken teilweise zu statisch, da sich beispielsweise nur der Arm mit der Waffe kurz zum Schuss nach vorne bewegt, der restliche Körper jedoch still bleibt
+* Die Idle-Animationen könnten etwas dezenter gestaltet werden, da die Figuren aktuell etwas zu stark auf und ab wippen
+
+-> Der Gesamteindruck zum Art Style ist weitgehend positiv mit wenigen Mängel, die noch verbessert werden sollten
 
 ## 3. Level 1 (Leah Berner)
-### 3.1 Level Aufbau Fragebogen mit Auswertung:
-[Level 1 Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095099/Level.1.Ergebnisse.docx)
+### 3.1 Level Aufbau Fragebogen:
+Sway-Seite: https://sway.office.com/LQd6VvEHi2Z06ENm?ref=Link 
+Fragebogen: https://forms.office.com/r/NpQ1s1vw8J 
+Ergebnisse: [Level 1 Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095099/Level.1.Ergebnisse.docx)
+### 3.2 Auswertung
+**Aufbau:**
+Positiv:
+* Der Weg des Spielers durch das Level ist intuitiv und die verschiedenen Räume sind klar erkennbar
+* Die Level des Spiels in mehrere Club-Ebenen aufzuteilen statt einem größeren Dungeon, ist weitgehend als positiv bewertet worden
+**NPCs:**
+Positiv:
+* Die Gegner werden auch als Gegner erkannt und ihre Anzahl im Level ist angemessen
+* Die Anzahl der „Raumfüller-NPCs“, die weder angesprochen werden können noch eine dramaturgische Rolle spielen ist angemessen
+* Es ist nicht irritierend, dass manche NPCs gleich aussehen
+Verbesserungswürdig:
+* Die Gegner könnten optisch mit einem neutralen NPC verwechselt werden, da beide viel rot am Körper tragen, lediglich die Haarfarbe ist unterschiedlich
+**Collectibles:**
+Positiv:
+* Die einsammelbaren Kronkorken sind weder zu schwer noch zu leicht zu finden
+* Die einsammelbare Pistole ist eher leicht zu finden, da sie essenziell für den Spielverlauf ist
+Verbesserungswürdig:
+* Die Collectibles (Code-Schnipsel für den Zugang zum VIP-Room) sind zu leicht zu finden
+
+-> Das Level ist bei den Testern eher durchschnittlich angekommen. Es gab etwas Kritik mit einigen Verbesserungsvorschlägen, die den Spielspaß noch deutlich anheben würden.
 
 ### 3.2 Test Flow Diagramm - Game Path
 ![Game Path](https://user-images.githubusercontent.com/100098226/178141351-17eecb14-8a0d-4e6b-b0d9-e82729e57813.PNG)
@@ -20,7 +69,7 @@ Der Test beginnt nachdem der Spieler das Level betreten hat, kann er den zugäng
 Der „normale“ Weg des Spielers durch das erste Level beginnt am Eingang des Clubs und endet mit dem Kampf gegen den Türsteher, um in das nächste Level zu gelangen. Wenn der Spieler den Kampf gegen der Türsteher umgehen möchte, kann er sich durch verschiedene Collectibles Zugang zu dem VIP-Raum verschaffen. Hier muss er lediglich gegen einen schwächeren Gegner kämpfen und kann anschließend direkt in das nächste Level gehen.
 
 ## 4.Items (Leah Berner)
-### 4.1 Test Flow Diagramm - Items
+### 4.1 Test Flow Diagramm 
 ![Items simpel](https://user-images.githubusercontent.com/100098226/178141366-26b97ca7-3c7c-4d63-a7ce-804fa664bd0d.PNG)
 ![Items detailliert](https://user-images.githubusercontent.com/100098226/178141368-950017c5-91af-4141-ae97-241478125e4a.PNG)
 
@@ -31,34 +80,43 @@ Der Test beginnt indem der Spieler keine Items besitzt. Wenn er genügend Geld h
 
 Es existieren zwei verschiedene Shops. Im Item Shop lassen sich Heal-Items in Form von Getränken kaufen. Außerdem kann sich der Spieler hier für die Kämpfe Frisbees und Discobomben zulegen. Beides sind einmalige Angriffe. Der Frisbee gibt dem Gegner Schaden als zusätzlichen Angriff und die Bombe stunned den Gegner, sodass dieser für eine Runde nicht angreifen kann. Im Dealer-Shop lassen sich zwei unterschiedliche Dinge erwerben. Zum einen die Augmentationen und zum anderen kann sich hier der Spieler jede Waffe, die in seinem Besitz ist, einmal upgraden lassen, um den Schaden zu erhöhen. Darunter fällt die Punch-Gun, die Cork-Gun und die Laser-Gun.
 
-### 4.3 Balancing - Kosten (Item-Shop & Dealer-Shop)
-![Kosten](https://user-images.githubusercontent.com/100098226/179239096-a1a207be-6989-444c-bf25-3dac410d7b00.PNG)
+### 4.3 Balancing - Kosten (Item-Shop)
+* Heal = 30 Cybucks
+* Discobomb = 20 Cybucks
+* Frisbee = 30 Cybucks
 
 ### 4.4 Balancing - Item Werte
+![Items](https://user-images.githubusercontent.com/100098226/180417930-d3769752-088d-4627-9f30-f0c914d8ead4.PNG)
 
 ## 5. Waffen (Leah Berner)
-### 5.1 Test Flow Diagramm - Waffen
+### 5.1 Test Flow Diagramm 
 ![Weapons](https://user-images.githubusercontent.com/100098226/178141363-d06e0940-bd0a-4572-a1eb-f5df727e8e27.PNG)
 
 Der Test beginnt ab Level 1, wenn der Spieler weder eine Waffe noch Munition besitzt (Außer die „Punch-Gun“, die er bereits im Tutorial-Level erhalten hat). Hinter dem Bar-Tresen liegt die Cork-Gun, dessen Munition Kronkorken sind, die als Collectible im Spiel einsammelbar ist. Nun besitzt der Spieler die Punch-Gun, die keine Munition braucht und lediglich auf eine Anzahl an Attacken pro Kampf beschränkt ist. Außerdem besitzt er nun die Cork-Gun mit der Anzahl an Munition, die er im Level gefunden hat. Wenn er bereits die gesamte Munition in Kämpfen verbraucht hat, besitzt er zwar noch die Waffe, jedoch kann sie nicht mehr genutzt werden. Waffen können nicht gedroppt werden. Sind sie einmal im Inventar, bleiben sie dort, bis der Spieler stirbt. Im Rooftop-level erhält der Spieler noch zusätzlich die Laser-Gun. Diese hat ebenfalls wie die Punch-Gun keine Munition, lediglich eine beschränkte Attacken-Anzahl pro Fight.
 
-### 5.2 Test Tree - Waffen
+### 5.2 Test Tree 
 Der Test Tree für die Waffen im Spiel werden unter 4. Items/ Test Tree - buyable Things aufgeführt.
 
-### 5.3 Balancing - Waffen Damage Werte
+### 5.3 Balancing - Damage Werte + Upgrade Kosten
+![Waffen](https://user-images.githubusercontent.com/100098226/180418027-d51aad5a-9f5e-4ada-b2df-0f1a9393332d.PNG)
+
+1 Upgrade = 50 Cybucks
 
 ## 6.Augmentationen (Leah Berner)
-### 6.1 Test Flow Diagramm - Augmentation
+### 6.1 Test Flow Diagramm 
 ![Augmentation](https://user-images.githubusercontent.com/100098226/178141358-e2042ccb-54d8-41e8-8b84-d47e3409bf91.PNG)
 
 Wenn der Spieler genug Geld besitzt, kann er sich beim Dealer eine oder gleich mehrere Augmentationen kaufen und somit seine Verteidigung in Kämpfen erhöhen. Wenn der Spieler nicht genug Geld besitzt, muss er gegen Gegner kämpfen und den Kampf gewinnen, um als Belohnung mehr Geld zu erhalten. Der Test endet, wenn der Spieler im Besitz von allen (sechs) kaufbaren Augmentationen ist und diese im Gameplay sichtbar und im Kampf funktionsfähig sind.
 
-### 6.2 Test Tree - Augmentationen
+### 6.2 Test Tree 
 ![Player](https://user-images.githubusercontent.com/100098226/178312919-06758113-276d-4471-8b70-6cf463df2b0b.PNG)
 
 Die Spielerfigur „Reese Carver“ kann sowohl optisch als Man als auch als Frau auftreten. Beide Körper lassen sich gleichermaßen augmentieren, beginnend mit dem linken Arm und endend mit dem rechten Auge. Nach jedem verlorenen Kampf beginnt der Spieler in dem jeweils anderen Körper erneut und verliert alle bereits erworbenen Augmentationen.
 
-### 6.3 Balancing - Augmentationen Defense Werte
+### 6.3 Balancing - Defense Werte + Kosten
+![Augmentationen](https://user-images.githubusercontent.com/100098226/180418521-929312a4-2858-45eb-bb86-38427145d567.PNG)
+
+1 Augmentation = 90 Cybucks
 
 ## 7. UI (Marko Lapadatovic)
 ### 7.1 Fragebogen UI mit Auswertung:
@@ -144,10 +202,18 @@ Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfe
 ![Kampf Player Paar Tabelle](https://user-images.githubusercontent.com/100348179/179215006-e5fac081-f1a9-4ed8-a7b4-3965d41fa8f7.PNG)
 
 ### 11.8 Balancing - Belohnungen für gewonnene Kämpfe (Leah Berner)
-![Belohnungen für gewonnene Fights](https://user-images.githubusercontent.com/100098226/179238960-0ab09894-d354-4caf-98ac-cf75c49dcea4.PNG)
+![Belohnungen für gewonnene Fights](https://user-images.githubusercontent.com/100098226/180418920-8ec64d96-3da4-4f2d-a976-66c6316244f7.PNG)
 
-### 11.9 Balancing - Player Damage Werte
+### 11.9 Balancing - NPC Damage Werte & Health Werte
+![Kampfsystem - Gegner Angriffe](https://user-images.githubusercontent.com/100098226/180419276-49bc6533-08de-4411-b315-62f2a7432212.PNG)
 
-### 11.10 Balancing - NPC Damage Werte & Health Werte
+![Kampfsystem - Leben der Gegner](https://user-images.githubusercontent.com/100098226/180419305-c8d842af-964d-46e8-aa75-abe204422e44.PNG)
 
-
+### 11.10 Exceltabelle mit Testdurchläufen 
+hier wurden mit verschiedenen Testdurchläufen sämtliche Kämpfe im Spiel simuliert und hinsichtlich:
+* HP-Wert des Spielers & der Gegner
+* Schadenswerte der Angriffe des Spielers & der Gegner
+* Möglichkeiten der Angriffe
+* Heal-Wert
+* Kosten von Items, Augmentationen und Waffen-Upgrades 
+getestet und entsprechend gebalanced.
