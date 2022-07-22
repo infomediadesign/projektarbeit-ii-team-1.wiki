@@ -135,6 +135,7 @@ Der Test beginnt ab Level 1, wenn der Spieler weder eine Waffe noch Munition bes
 
 ### 5.2 Test Tree 
 (Leah Berner)
+
 Der Test Tree für die Waffen im Spiel werden unter 4. Items/ Test Tree - buyable Things aufgeführt.
 
 ### 5.3 Balancing - Damage Werte + Upgrade Kosten 
@@ -147,18 +148,21 @@ Der Test Tree für die Waffen im Spiel werden unter 4. Items/ Test Tree - buyabl
 (Leah Berner)
 ### 6.1 Test Flow Diagramm 
 (Leah Berner)
+
 ![Augmentation](https://user-images.githubusercontent.com/100098226/178141358-e2042ccb-54d8-41e8-8b84-d47e3409bf91.PNG)
 
 Wenn der Spieler genug Geld besitzt, kann er sich beim Dealer eine oder gleich mehrere Augmentationen kaufen und somit seine Verteidigung in Kämpfen erhöhen. Wenn der Spieler nicht genug Geld besitzt, muss er gegen Gegner kämpfen und den Kampf gewinnen, um als Belohnung mehr Geld zu erhalten. Der Test endet, wenn der Spieler im Besitz von allen (sechs) kaufbaren Augmentationen ist und diese im Gameplay sichtbar und im Kampf funktionsfähig sind.
 
 ### 6.2 Test Tree 
 (Leah Berner)
+
 ![Player](https://user-images.githubusercontent.com/100098226/178312919-06758113-276d-4471-8b70-6cf463df2b0b.PNG)
 
 Die Spielerfigur „Reese Carver“ kann sowohl optisch als Man als auch als Frau auftreten. Beide Körper lassen sich gleichermaßen augmentieren, beginnend mit dem linken Arm und endend mit dem rechten Auge. Nach jedem verlorenen Kampf beginnt der Spieler in dem jeweils anderen Körper erneut und verliert alle bereits erworbenen Augmentationen.
 
 ### 6.3 Balancing - Defense Werte + Kosten 
 (Marko Lapadatovic)+(Leah Berner)
+
 ![Augmentationen](https://user-images.githubusercontent.com/100098226/180418521-929312a4-2858-45eb-bb86-38427145d567.PNG)
 
 **1 Augmentation = 90 Cybucks**
