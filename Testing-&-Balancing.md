@@ -320,6 +320,7 @@ Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfe
 
 ### 11.8 Balancing - Belohnungen für gewonnene Kämpfe 
 (Leah Berner)
+
 ![Belohnungen für gewonnene Fights](https://user-images.githubusercontent.com/100098226/180418920-8ec64d96-3da4-4f2d-a976-66c6316244f7.PNG)
 
 ### 11.9 Balancing - NPC Damage Werte & Health Werte 
