@@ -34,6 +34,8 @@ Es existieren zwei verschiedene Shops. Im Item Shop lassen sich Heal-Items in Fo
 ### 4.3 Balancing - Kosten (Item-Shop & Dealer-Shop)
 ![Kosten](https://user-images.githubusercontent.com/100098226/179239096-a1a207be-6989-444c-bf25-3dac410d7b00.PNG)
 
+### 4.4 Balancing - Item Werte
+
 ## 5. Waffen (Leah Berner)
 ### 5.1 Test Flow Diagramm - Waffen
 ![Weapons](https://user-images.githubusercontent.com/100098226/178141363-d06e0940-bd0a-4572-a1eb-f5df727e8e27.PNG)
@@ -43,7 +45,7 @@ Der Test beginnt ab Level 1, wenn der Spieler weder eine Waffe noch Munition bes
 ### 5.2 Test Tree - Waffen
 Der Test Tree für die Waffen im Spiel werden unter 4. Items/ Test Tree - buyable Things aufgeführt.
 
-### 5.3 Balancing - Waffen
+### 5.3 Balancing - Waffen Damage Werte
 
 ## 6.Augmentationen (Leah Berner)
 ### 6.1 Test Flow Diagramm - Augmentation
@@ -56,7 +58,7 @@ Wenn der Spieler genug Geld besitzt, kann er sich beim Dealer eine oder gleich m
 
 Die Spielerfigur „Reese Carver“ kann sowohl optisch als Man als auch als Frau auftreten. Beide Körper lassen sich gleichermaßen augmentieren, beginnend mit dem linken Arm und endend mit dem rechten Auge. Nach jedem verlorenen Kampf beginnt der Spieler in dem jeweils anderen Körper erneut und verliert alle bereits erworbenen Augmentationen.
 
-### 6.3 Balancing - Augmentationen
+### 6.3 Balancing - Augmentationen Defense Werte
 
 ## 7. UI (Marko Lapadatovic)
 ### 7.1 Fragebogen UI mit Auswertung:
@@ -144,6 +146,8 @@ Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfe
 ### 11.8 Balancing - Belohnungen für gewonnene Kämpfe (Leah Berner)
 ![Belohnungen für gewonnene Fights](https://user-images.githubusercontent.com/100098226/179238960-0ab09894-d354-4caf-98ac-cf75c49dcea4.PNG)
 
-### 11.9 Balancing - Kampfsystem
+### 11.9 Balancing - Player Damage Werte
+
+### 11.10 Balancing - NPC Damage Werte & Health Werte
 
 
