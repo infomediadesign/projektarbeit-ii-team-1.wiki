@@ -44,6 +44,7 @@ Verbesserungswürdig:
 * Die Angriffs-Animationen wirken teilweise zu statisch, da sich beispielsweise nur der Arm mit der Waffe kurz zum Schuss nach vorne bewegt, der restliche Körper jedoch still bleibt
 * Die Idle-Animationen könnten etwas dezenter gestaltet werden, da die Figuren aktuell etwas zu stark auf und ab wippen
 
+
 -> Der Gesamteindruck zum Art Style ist weitgehend positiv mit wenigen Mängel, die noch verbessert werden sollten
 
 ## 3. Level 1 (Leah Berner)
@@ -53,22 +54,35 @@ Fragebogen: https://forms.office.com/r/NpQ1s1vw8J
 Ergebnisse: [Level 1 Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095099/Level.1.Ergebnisse.docx)
 ### 3.2 Auswertung
 **Aufbau:**
+
 Positiv:
+
 * Der Weg des Spielers durch das Level ist intuitiv und die verschiedenen Räume sind klar erkennbar
 * Die Level des Spiels in mehrere Club-Ebenen aufzuteilen statt einem größeren Dungeon, ist weitgehend als positiv bewertet worden
+
 **NPCs:**
+
 Positiv:
+
 * Die Gegner werden auch als Gegner erkannt und ihre Anzahl im Level ist angemessen
 * Die Anzahl der „Raumfüller-NPCs“, die weder angesprochen werden können noch eine dramaturgische Rolle spielen ist angemessen
 * Es ist nicht irritierend, dass manche NPCs gleich aussehen
+
 Verbesserungswürdig:
+
 * Die Gegner könnten optisch mit einem neutralen NPC verwechselt werden, da beide viel rot am Körper tragen, lediglich die Haarfarbe ist unterschiedlich
+
 **Collectibles:**
+
 Positiv:
+
 * Die einsammelbaren Kronkorken sind weder zu schwer noch zu leicht zu finden
 * Die einsammelbare Pistole ist eher leicht zu finden, da sie essenziell für den Spielverlauf ist
+
 Verbesserungswürdig:
+
 * Die Collectibles (Code-Schnipsel für den Zugang zum VIP-Room) sind zu leicht zu finden
+
 
 -> Das Level ist bei den Testern eher durchschnittlich angekommen. Es gab etwas Kritik mit einigen Verbesserungsvorschlägen, die den Spielspaß noch deutlich anheben würden.
 
