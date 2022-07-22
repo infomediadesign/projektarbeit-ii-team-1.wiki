@@ -259,6 +259,7 @@ Der Test beginnt, wenn der Spieler das Spiel startet und eine Spielrunde initiie
 
 ### 9.4 paarweise kombinatorische Tabelle - Tastenkombinationen 
 (Marko Lapadatovic)
+
 ![Tastenkombination Paar Tabelle](https://user-images.githubusercontent.com/100348179/178779301-97dcb802-4342-42b6-bca0-4655bd4d4d5c.PNG)
 
 ## 10. Story + Dialoge 
@@ -269,12 +270,14 @@ Der Test beginnt, wenn der Spieler das Spiel startet und eine Spielrunde initiie
 (Marko Lapadatovic)+(Leah Berner)
 ### 11.1 Test Flow Diagramm - Kampfsystem 
 (Marko Lapadatovic)
+
 ![Kampfsystem](https://user-images.githubusercontent.com/100348179/180026050-384045de-f2da-4275-bf54-809c02f58e57.png)
 
 Der Test beginnt, wenn der Spieler in einen Kampf mit einem entsprechenden NPC gerät. Der Spieler landet im Kampf Screen, indem er den Spielercharakter und gegenüber den NPC sieht. Des Weiteren sind die verschiedenen Angriffsmöglichkeiten zu sehen sowie die Inventaroption und die „Flee“-Option. Der Spieler kann nun eine Attacke auswählen, mit der er angreift oder er wählt ein Item aus, welches er vorher einsetzen möchte. Nun wird der Schaden der Attacke dem Leben des NPC abgezogen. Nach der Schadensverrechnung ist der NPC mit Angreifen an der Reihe. Hierbei findet die Auswahl der Attacken in einer vordefinierten Reihenfolge statt. Wird dem Spieler das Schaden der NPC Attacke verrechnet, endet der Zug des NPC und der Spieler ist wieder am Zug. Der Test endet, wenn der Spieler einen Kampf bestreitet, dabei mindestens eine Attacke auswählt, ein Item einsetzt und Schaden vom NPC erhält unabhängig davon, ob der Kampf gewonnen oder verloren wird.
 
 ### 11.2 Test Flow Diagramm - Kampf 
 (Leah Berner)
+
 ![Flow Diagramm Kampf allgemein](https://user-images.githubusercontent.com/100098226/178141473-0dbe511d-274d-4a78-924a-ded4ec2289c1.png)
 
 Ausgangssituation für den Test: der Spieler ist am Leben
@@ -282,18 +285,21 @@ Wenn der Spieler mit einem Gegner interagiert, soll er noch die Möglichkeit hab
 
 ### 11.3 Test Flow Diagramm - Offense Mechanik 
 (Marko Lapadatovic)+(Leah Berner)
+
 ![Offense Mechanik Flow Diagramm](https://user-images.githubusercontent.com/100098226/178141475-9b8817ea-cc4e-4488-8dbf-c369ab8b2bde.png)
 
 Nachdem sich der Spieler für einen Kampf mit dem Gegner entschieden hat, statt zu fliehen, wird in den Fightscreen gewechselt. Hier beginnt nun der Kampf. Der Spieler darf als erster angreifen und hat dabei eine Auswahl zwischen verschiedenen Angriffen, von denen er eine wählen kann. Alternativ kann sich der Spieler auch zunächst ein Item aus seinem Inventar aussuchen. Dies kann entweder Heal für sich selber oder ein weiteres Objekt sein, mit dem der Gegner angegriffen werden kann. Da der Griff ins Inventar als zusätzliche Bonusaktion gewertet wird, kann der Spieler anschließend noch mit einer normalen Attacke angreifen. Anschließend sollte sich der HP Wert des Gegners gemäß des Angriffs ändern. Nun ist der Gegner an der Reihe. Test zu Ende
 
 ### 11.4 Test Flow Diagramm - Offenseberechnung Player 
 (Marko Lapadatovic)+(Leah Berner)
+
 ![Offensberechnung Player](https://user-images.githubusercontent.com/100098226/178141478-1b6a74d7-88c6-4a56-9579-60ef244705a8.png)
 
 Der Test beginnt ab dem Punkt, an dem der Spieler im Kampf vor der Wahl steht, welche Attacke er gleich ausführen möchte oder ob er ein Item aus dem Inventar nutzen möchte. Dort steht ihm die Wahl zwischen einer Bombe, die den Gegner für eine Runde aussetzen lässt („stunned“), Heal oder eine zusätzliche Attacke, die dem Gegner Schaden einbringt. Nachdem der Spieler nun ein Item eingesetzt hat, ist ihm noch eine Attacke offen. Die Attacke kann der Spieler auch auswählen, wenn er sich gegen ein Item entschieden hat. Er hat eine Wahl zwischen maximal vier Attacken, die unterschiedlich viel Schaden machen. Jede Attacke hat pro Kampf eine festgelegte Einsatz-Anzahl. Somit muss sich der Spieler seine Angriffe und ihre Kombinationen gut überlegen. Nach der Attacke ändert sich der HP Wert des Gegners gemäß des Angriffs auf ihn. Jetzt ist der Gegner mit seiner Attacke an der Reihe.
 
 ### 11.5 Test Flow Diagramm - Offenseberechnung Enemie 
 (Marko Lapadatovic)+(Leah Berner)
+
 ![Offensberechnung Enemie](https://user-images.githubusercontent.com/100098226/178141480-6f5d373c-01f0-4afd-98b4-9ded6584a848.png)
 
 Der Angriff des Gegners besteht immer nur aus einer einer Attacke aus einer Auswahl von insgesamt drei Attacken. Diese laufen in einer zuvor bestimmten Reihenfolge ab. Wenn der Gegner nun eine Attacke auf den Spieler ausgeübt hat, erhält dieser den Schadenswert des Angriffs abzüglich seines eigenen Verteidigungswertes. Dieser Verteidigungswert wird vom Grad der Augmentation bestimmt. Je mehr Augmentationen der Spieler an sich trägt, desto höher wird seine Verteidigung.
@@ -302,12 +308,14 @@ Anschließend darf der Spieler den Gegner angreifen. Dieser rundenbasierte Kampf
 
 ### 11.6 Test Tree - Battle 
 (Leah Berner)
+
 ![battle](https://user-images.githubusercontent.com/100098226/178312452-355aa196-04a5-490a-95d4-7e90da543358.PNG)
 
 Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfen möchte. Im Kampf kann er entscheiden, ob er den Gegner direkt mit einer Waffe attackieren möchte oder zuerst im Inventar Heal nehmen möchte. Falls im Besitz, kann als Zusatzattacke de Frisbee oder die Bombe aus dem Inventar auf den Gegner geworfen werden. Anschließend hat er noch die Wahl zwischen seinen Attacken. Nun ist der Spieler mit seinem Angriff fertig und der Gegner ist an der Reihe, sofern dieser noch am Leben ist.
 
 ### 11.7 paarweise kombinatorische Tabelle - Kampf aus Player Perspektive 
 (Marko Lapadatovic)
+
 ![Kampf Player Paar Tabelle](https://user-images.githubusercontent.com/100348179/179215006-e5fac081-f1a9-4ed8-a7b4-3965d41fa8f7.PNG)
 
 ### 11.8 Balancing - Belohnungen für gewonnene Kämpfe 
@@ -316,12 +324,14 @@ Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfe
 
 ### 11.9 Balancing - NPC Damage Werte & Health Werte 
 (Marko Lapadatovic)+(Leah Berner)
+
 ![Kampfsystem - Gegner Angriffe](https://user-images.githubusercontent.com/100098226/180419276-49bc6533-08de-4411-b315-62f2a7432212.PNG)
 
 ![Kampfsystem - Leben der Gegner](https://user-images.githubusercontent.com/100098226/180419305-c8d842af-964d-46e8-aa75-abe204422e44.PNG)
 
 ### 11.10 Exceltabelle mit Testdurchläufen 
 (Marko Lapadatovic)+(Leah Berner)
+
 Exceltabelle: [Kampfbalancing.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9167739/Kampfbalancing.xlsx)
 
 hier wurden mit verschiedenen Testdurchläufen sämtliche Kämpfe im Spiel simuliert und hinsichtlich:
