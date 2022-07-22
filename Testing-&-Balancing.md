@@ -4,8 +4,11 @@
 ## 2. Art Style (Leah Berner)
 ### 2.1 Art Style Fragebogen: 
 Sway-Seite: https://sway.office.com/DS7maqaTKhBfFjfC?ref=Link
+
 Fragebogen: https://forms.office.com/r/L9rA0hsEvL
+
 Ergebnisse: [Art Style Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095091/Art.Style.Ergebnisse.docx)
+
 ### 2.2 Auswertung
 **Environment:**
 
@@ -49,9 +52,13 @@ Verbesserungswürdig:
 
 ## 3. Level 1 (Leah Berner)
 ### 3.1 Level Aufbau Fragebogen:
+
 Sway-Seite: https://sway.office.com/LQd6VvEHi2Z06ENm?ref=Link 
+
 Fragebogen: https://forms.office.com/r/NpQ1s1vw8J 
+
 Ergebnisse: [Level 1 Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095099/Level.1.Ergebnisse.docx)
+
 ### 3.2 Auswertung
 **Aufbau:**
 
