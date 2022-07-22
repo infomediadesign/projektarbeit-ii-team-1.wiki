@@ -47,7 +47,7 @@ Verbesserungswürdig:
 * Die Angriffs-Animationen wirken teilweise zu statisch, da sich beispielsweise nur der Arm mit der Waffe kurz zum Schuss nach vorne bewegt, der restliche Körper jedoch still bleibt
 * Die Idle-Animationen könnten etwas dezenter gestaltet werden, da die Figuren aktuell etwas zu stark auf und ab wippen
 
-**-> ** Der Gesamteindruck zum Art Style ist weitgehend positiv mit wenigen Mängel, die noch verbessert werden sollten
+**-** **>** Der Gesamteindruck zum Art Style ist weitgehend positiv mit wenigen Mängel, die noch verbessert werden sollten
 
 ## 3. Level 1 (Leah Berner)
 ### 3.1 Level Aufbau Fragebogen:
