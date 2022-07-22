@@ -8,25 +8,39 @@ Fragebogen: https://forms.office.com/r/L9rA0hsEvL
 Ergebnisse: [Art Style Ergebnisse.docx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9095091/Art.Style.Ergebnisse.docx)
 ### 2.2 Auswertung
 **Environment:**
+
 Positiv:
+
 * Die Tester waren weitgehend zufrieden mit der Optik der Tiles
+
 Verbesserungsbedürftig:
+
 * Die Farbgebung des Bodens sticht zu sehr ins Auge
 * Die Perspektive vereinzelter Möbelstücke (z.B. DJ Pult) ist inkorrekt, da diese mehr in einer Seitenansicht statt Topdown gepixelt wurden
+
 **Charaktere:**
+
 Positiv:
+
 * Die einzelnen Charaktere sind jeweils gut erkennbar und voneinander zu unterscheiden
 * Sie heben sich vom Hintergrund ab, statt mit ihm durch die Farben zu verschmelzen
+
 Verbesserungsbedürftig:
+
 * Die Seitenansicht der Charaktere passt optisch weniger zur Frontansicht, da die Nase für diese Perspektive zu tief und der Haaransatz zu hoch sitzt
 * Die Punk Frisur des männlichen Hauptcharakters sieht in der Seitenansicht perspektivisch nicht stimmig aus
+
 **Animationen:**
+
 Positiv:
+
 * Der Walkcycle sowohl des männlichen als auch des weiblichen Spielercharakters wirken auf die Tester natürlich
 * Die Idle-Animationen der Charaktere sind etwas zu eklatant, wurden jedoch noch als natürlich eingestuft
 * Das Ziel / die Art  jeder Attacke ist erkennbar, ebenso wie die entsprechende Reaktion der angegriffenen Figur
 * Alle Animationen werden als flüssige Bewegungen wahrgenommen
+
 Verbesserungswürdig:
+
 * Die Angriffs-Animationen wirken teilweise zu statisch, da sich beispielsweise nur der Arm mit der Waffe kurz zum Schuss nach vorne bewegt, der restliche Körper jedoch still bleibt
 * Die Idle-Animationen könnten etwas dezenter gestaltet werden, da die Figuren aktuell etwas zu stark auf und ab wippen
 
