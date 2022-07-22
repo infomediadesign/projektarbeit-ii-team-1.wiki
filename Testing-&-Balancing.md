@@ -133,7 +133,7 @@ Der Test Tree für die Waffen im Spiel werden unter 4. Items/ Test Tree - buyabl
 ### 5.3 Balancing - Damage Werte + Upgrade Kosten
 ![Waffen](https://user-images.githubusercontent.com/100098226/180418027-d51aad5a-9f5e-4ada-b2df-0f1a9393332d.PNG)
 
-1 Upgrade = 50 Cybucks
+**1 Upgrade = 50 Cybucks**
 
 ## 6.Augmentationen (Leah Berner)
 ### 6.1 Test Flow Diagramm 
@@ -149,7 +149,7 @@ Die Spielerfigur „Reese Carver“ kann sowohl optisch als Man als auch als Fra
 ### 6.3 Balancing - Defense Werte + Kosten
 ![Augmentationen](https://user-images.githubusercontent.com/100098226/180418521-929312a4-2858-45eb-bb86-38427145d567.PNG)
 
-1 Augmentation = 90 Cybucks
+**1 Augmentation = 90 Cybucks**
 
 ## 7. UI (Marko Lapadatovic)
 ### 7.1 Fragebogen UI mit Auswertung:
