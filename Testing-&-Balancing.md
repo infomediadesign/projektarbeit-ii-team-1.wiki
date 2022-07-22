@@ -152,28 +152,69 @@ Die Spielerfigur „Reese Carver“ kann sowohl optisch als Man als auch als Fra
 **1 Augmentation = 90 Cybucks**
 
 ## 7. UI (Marko Lapadatovic)
-### 7.1 Fragebogen UI mit Auswertung:
+### 7.1 UI Fragebogen:
+Sway-Seite: https://sway.office.com/CUeX3ULMdT8QzwAg?ref=Link
 
-### 7.2 Test Flow Diagramm - UI und Einstellungen
+Fragebogen: https://forms.office.com/r/Z100NWHJgQ
+
+Ergebnisse: [UI Ergebnisse.pdf](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9167665/UI.Ergebnisse.pdf)
+
+### 7.2 Auswertung
+
+**Optik:**
+
+Positiv:
+* Die Tester waren weitgehen zufrieden mit der Optik des User Interfaces
+
+Verbesserungsbedürftig:
+* Die Farben des User Interfaces 
+
+**Menüführung:**
+
+Positiv:
+* Die Tester waren sehr zufrieden mit dem Aufbau des User Interfaces und wie durch das Menü navigiert wird.
+
+Verbesserungsbedürftig:
+* Potenziell mehr Einstellungsmöglichkeiten, um das Spielerlebnis individueller zu konfigurieren
+
+**Skill Tree:**
+
+Positiv:
+* Die Tester waren sehr zufrieden mit der Übersichtlichkeit der Skills und deren Anordnung
+
+Verbesserungsbedürftig:
+* Potenziell weitere Skills, die zum Setting passen oder dem Setting entsprechend hervorstehen
+
+**Fight Screen:**
+
+Positiv:
+* Die Tester waren weitgehend zufrieden mit dem Fight Screen
+
+Verbesserungsbedürftig:
+* Die Farbwahl der UI Elemente anpassen und diverse Farbkombinationen testen
+
+-> Der Gesamteindruck zum User Interface ist größtenteils positiv, jedoch gibt es Verbesserungsraum im Bereich der Farbgebung der UI Elemente 
+
+### 7.3 Test Flow Diagramm - UI und Einstellungen
 ![UI und Einstellungen](https://user-images.githubusercontent.com/100348179/178763187-205b14b9-b52b-4713-9d55-9c2e85b34107.png)
 
 Der Test beginnt mit dem Starten des Spiels, welcher unmittelbar zum Home-Screen führt. Von da aus ist der Spieler in der Lage, zu den Optionen zu navigieren, um dort die Lautstärke der Musik, der Soundeffekte (SFX) und die Helligkeit des Spiels auf einer Skala von 0 – 100 anzupassen. Ebenfalls kann der Vollbildmodus ein oder ausgeschaltet werden. Navigiert der Spieler zurück zum Home-Screen, kann er sich nun auch die Credits aufrufen, um sich die Namen der an der Entwicklung des Spiels beteiligten anzusehen. Verlässt der Spieler die Credits, landet er wieder auf dem Home-Screen, wo er auch eine Spielrunde starten kann. Im Spiel angekommen kann er auf weitere Interfaces zugreifen wie das Spielerinventar dem Spieler Skill Tree, dem Shop Screen durch Besuch bei einem Händler und dem Fight Screen, welcher erst durch einen initiierten Kampf zugänglich ist. Im Fight Screen kann nun auf die Angriffsmöglichkeiten zugegriffen werden, auf die Flucht Option und auf das Spielerinventar. Wird der Kampf gewonnen oder verloren, bringt den Spieler wieder zum Roaming Screen, von wo er dann zugriff auf das Spielmenü und somit auch wieder Zugriff auf die Einstellungen hat. Der Test endet, wenn der Spieler erfolgreich eine Einstellungen ändern konnte, einen Namen der beteiligten Entwickler nennen kann, ein Item im Spiel gekauft hat, einen Kampf bestritten hat und am Ende das Spiel über die "Exit"-Option verlässt.
 
-### 7.3 Test Tree - User Interface (Leah Berner)
+### 7.4 Test Tree - User Interface (Leah Berner)
 ![User Interface](https://user-images.githubusercontent.com/100098226/178312388-216b3ba9-6774-48ac-a303-864e3decbcfb.PNG)
 
 Die Kamera ist im Spiel auf den Spieler fokussiert. Dies sieht man im Game Screen, der sich stetig mit dem Spieler mitbewegt, welcher sich in der Mitte des Screens bewegt. In der oberen linken Ecke ist eine Anzeige sichtbar mit Informationen über die Geldmenge im Besitz des Spielers und das Level, in dem sich der Spieler gerade befindet. Der Battle Screen besteht aus einem Bild, in dem der Spieler und der Gegner eine feste Position besitzen. In den Ecken ist jeweils die Lebensanzeige zu sehen und am unteren Screen-Rand sind Buttens für die verschiedenen Attacken und dem Inventar, zwischen denen der Spieler wählen kann. Es existieren zwei verschiedene Shop Screens. In einem Shop lassen sich Items kaufen und in dem anderen Shop werden Augmentationen und Waffen-Upgrades verkauft. Der Skill Tree dient nur als Information für den Spieler, in dem er die Vorteile für jede Augmentation einsehen kann, unabhängig davon, ob diese bereits in seinem Besitz ist oder nicht.
 
-### 7.4 Test Tree - Options (Leah Berner)
+### 7.5 Test Tree - Options (Leah Berner)
 ![Options](https://user-images.githubusercontent.com/100098226/178312362-049ef659-61d7-4848-9114-3abb8a9ea3ff.PNG)
 
 In den Optionen lässt sich der Grad der Helligkeit und beim Sound die Lautstärke der Musik und der Soundeffekte einstellen. Außerdem kann der Spieler zwischen Fullscreen und dem Fenstermodus wählen.
 
-### 7.5 paarweise kombinatorische Tabelle - Einstellungen (Marko Lapadatovic)
+### 7.6 paarweise kombinatorische Tabelle - Einstellungen (Marko Lapadatovic)
 ![Options Paar-Tabelle](https://user-images.githubusercontent.com/100098226/178141665-61a0bce8-9796-41a6-9f08-d6787cc7774c.PNG)
 
 ## 8. Tutorial-Level (Marko Lapadatovic)
-### 8.1 Fragebogen Tutorial-Level mit Auswertung:
+### 8.1 Tutorial-Level Fragebogen:
 
 ## 9. Prototyp 
 ### 9.1 Test Flow Diagramm - Steuerung (Leah Berner)
@@ -243,6 +284,8 @@ Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfe
 ![Kampfsystem - Leben der Gegner](https://user-images.githubusercontent.com/100098226/180419305-c8d842af-964d-46e8-aa75-abe204422e44.PNG)
 
 ### 11.10 Exceltabelle mit Testdurchläufen 
+Exceltabelle: [Kampfbalancing.xlsx](https://github.com/infomediadesign/projektarbeit-ii-team-1/files/9167739/Kampfbalancing.xlsx)
+
 hier wurden mit verschiedenen Testdurchläufen sämtliche Kämpfe im Spiel simuliert und hinsichtlich:
 * HP-Wert des Spielers & der Gegner
 * Schadenswerte der Angriffe des Spielers & der Gegner
