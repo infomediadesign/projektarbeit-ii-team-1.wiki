@@ -250,3 +250,7 @@ hier wurden mit verschiedenen Testdurchläufen sämtliche Kämpfe im Spiel simul
 * Heal-Wert
 * Kosten von Items, Augmentationen und Waffen-Upgrades 
 getestet und entsprechend gebalanced.
+
+Die dunkel eingerahmten Tests beinhalten die final gebalancten Werte. 
+Ziel war es, dass der Spieler den Türsteher im ersten Level erst mit 2 Augmentationen besiegen kann. Der Boss am Ende des Rooftop-Leves soll erst ab 5 Augmentationen zu bewältigen sein. 
+Wenn der Spieler versucht mit weniger Defens gegen den jeweiligen Level-Boss zu kämpfen wird ihm das Geld für benötigtes Heal ausgehen und er verliert.
