@@ -47,7 +47,7 @@ Verbesserungswürdig:
 * Die Angriffs-Animationen wirken teilweise zu statisch, da sich beispielsweise nur der Arm mit der Waffe kurz zum Schuss nach vorne bewegt, der restliche Körper jedoch still bleibt
 * Die Idle-Animationen könnten etwas dezenter gestaltet werden, da die Figuren aktuell etwas zu stark auf und ab wippen
 
-**-> **Der Gesamteindruck zum Art Style ist weitgehend positiv mit wenigen Mängel, die noch verbessert werden sollten
+**-> ** Der Gesamteindruck zum Art Style ist weitgehend positiv mit wenigen Mängel, die noch verbessert werden sollten
 
 ## 3. Level 1 (Leah Berner)
 ### 3.1 Level Aufbau Fragebogen:
@@ -89,7 +89,7 @@ Verbesserungswürdig:
 
 * Die Collectibles (Code-Schnipsel für den Zugang zum VIP-Room) sind zu leicht zu finden
 
-**-> **Das Level ist bei den Testern eher durchschnittlich angekommen. Es gab etwas Kritik mit einigen Verbesserungsvorschlägen, die den Spielspaß noch deutlich anheben würden.
+**-> ** Das Level ist bei den Testern eher durchschnittlich angekommen. Es gab etwas Kritik mit einigen Verbesserungsvorschlägen, die den Spielspaß noch deutlich anheben würden.
 
 ### 3.2 Test Flow Diagramm - Game Path
 ![Game Path](https://user-images.githubusercontent.com/100098226/178141351-17eecb14-8a0d-4e6b-b0d9-e82729e57813.PNG)
