@@ -31,9 +31,7 @@ Der Test beginnt indem der Spieler keine Items besitzt. Wenn er genügend Geld h
 
 Es existieren zwei verschiedene Shops. Im Item Shop lassen sich Heal-Items in Form von Getränken kaufen. Außerdem kann sich der Spieler hier für die Kämpfe Frisbees und Discobomben zulegen. Beides sind einmalige Angriffe. Der Frisbee gibt dem Gegner Schaden als zusätzlichen Angriff und die Bombe stunned den Gegner, sodass dieser für eine Runde nicht angreifen kann. Im Dealer-Shop lassen sich zwei unterschiedliche Dinge erwerben. Zum einen die Augmentationen und zum anderen kann sich hier der Spieler jede Waffe, die in seinem Besitz ist, einmal upgraden lassen, um den Schaden zu erhöhen. Darunter fällt die Punch-Gun, die Cork-Gun und die Laser-Gun.
 
-### 4.3 Kostenberechnung - Items 
-
-### 4.4 Balancing - Kosten (Item-Shop & Dealer-Shop)
+### 4.3 Balancing - Kosten (Item-Shop & Dealer-Shop)
 ![Kosten](https://user-images.githubusercontent.com/100098226/179239096-a1a207be-6989-444c-bf25-3dac410d7b00.PNG)
 
 ## 5. Waffen (Leah Berner)
@@ -45,9 +43,7 @@ Der Test beginnt ab Level 1, wenn der Spieler weder eine Waffe noch Munition bes
 ### 5.2 Test Tree - Waffen
 Der Test Tree für die Waffen im Spiel werden unter 4. Items/ Test Tree - buyable Things aufgeführt.
 
-### 5.3 Kostenberechnung - Waffen
-
-### 5.4 Balancing - Waffen
+### 5.3 Balancing - Waffen
 
 ## 6.Augmentationen (Leah Berner)
 ### 6.1 Test Flow Diagramm - Augmentation
@@ -60,9 +56,7 @@ Wenn der Spieler genug Geld besitzt, kann er sich beim Dealer eine oder gleich m
 
 Die Spielerfigur „Reese Carver“ kann sowohl optisch als Man als auch als Frau auftreten. Beide Körper lassen sich gleichermaßen augmentieren, beginnend mit dem linken Arm und endend mit dem rechten Auge. Nach jedem verlorenen Kampf beginnt der Spieler in dem jeweils anderen Körper erneut und verliert alle bereits erworbenen Augmentationen.
 
-### 6.3 Kostenberechnung - Augmentationen
-
-### 6.4 Balancing - Augmentationen
+### 6.3 Balancing - Augmentationen
 
 ## 7. UI (Marko Lapadatovic)
 ### 7.1 Fragebogen UI mit Auswertung:
@@ -147,7 +141,7 @@ Im Battle kann sich der Spieler zunächst entscheiden ob er fliehen oder kämpfe
 ### 11.7 paarweise kombinatorische Tabelle - Kampf aus Player Perspektive (Marko Lapadatovic)
 ![Kampf Player Paar Tabelle](https://user-images.githubusercontent.com/100348179/179215006-e5fac081-f1a9-4ed8-a7b4-3965d41fa8f7.PNG)
 
-### 11.8 Kostenberechnung - Belohnungen für gewonnene Kämpfe (Leah Berner)
+### 11.8 Balancing - Belohnungen für gewonnene Kämpfe (Leah Berner)
 ![Belohnungen für gewonnene Fights](https://user-images.githubusercontent.com/100098226/179238960-0ab09894-d354-4caf-98ac-cf75c49dcea4.PNG)
 
 ### 11.9 Balancing - Kampfsystem
