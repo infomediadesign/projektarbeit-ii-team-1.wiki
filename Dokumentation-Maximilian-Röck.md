@@ -124,3 +124,44 @@ Wie im Code kommentiert kann es zu Spielabstürzen kommen, wenn die Bedingungen 
 **Musik:**
 * Weitere Arbeit an dem begonnenen Track (08.07.) [~1,5h]
 * Fortsetzung des begonnenen Tracks, das womöglich als Boss-Theme genutzt werden wird (13.07.) [~3h]
+
+### Später Juli
+
+**Code:**
+* Implementierung von Idle-Animationen für NPCs und den Spieler, NPCs drehen sich jetzt bei Interaktion zum Spieler. Bei dieser Implementierung konnte ich sehr davon profitieren, dass ich meinen Code auf eine sehr wiederverwendbare Weise geschrieben habe. So konnte ich für die Idle-Animation des Spielers die actor.animate()-Funktion wiederverwenden und lediglich ein anderes Spritesheet einfügen. Außerdem konnte ich für das Drehen des NPCs die actor.turn()-Funktion wiederverwenden.
+
+`void Actor::animate()
+{
+	// Reminder: framesCounter++ belongs in the Update()-Method of the classes
+	// (Prevents animation from speeding up when multiple move-keys are pressed)
+	if (this->framesCounter >= (60 / this->frameSpeed))
+	{
+		this->framesCounter = 0;
+		this->currentFrame++;
+
+		if (this->currentFrame > 3) this->currentFrame = 0;
+
+		this->frameRec.x = (float)this->currentFrame * (float)this->spritesheet.width / 4;
+	}
+}` 
+
+Bsp: die animate()-Funktion steuert lediglich das frameRec, also den Ausschnitt aus einem Spritesheet
+
+`void Player::Draw()
+{
+    if (this->playIdle == false)
+    {
+        DrawTextureRec(this->spritesheet, this->frameRec, this->position, WHITE);
+    }
+    else
+        DrawTextureRec(this->spritesheetIdle, this->frameRec, this->position, WHITE);
+    // Debug-Boxes
+    DrawRectangleLines(this->collisionBox.x, this->collisionBox.y, this->collisionBox.width, this->collisionBox.height,
+                       GREEN);
+    DrawRectangleLines(this->interactionBox.x, this->interactionBox.y, this->interactionBox.width, this->interactionBox.height,
+                       BLUE);
+
+    this->dialogueManager.drawDialogue();
+}`
+
+Bei player.Draw() muss also lediglich abgefragt werden, welches Spritesheet am Ende animiert und gerendert werden soll. Das funktioniert in erster Linie deshalb, weil die Spritesheets für die Idle- und Walk-Animationen die exakt gleiche Aufteilung und die gleichen Maße haben.
