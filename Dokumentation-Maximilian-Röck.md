@@ -164,4 +164,6 @@ Bsp: die animate()-Funktion steuert lediglich das frameRec, also den Ausschnitt 
     this->dialogueManager.drawDialogue();
 }`
 
-Bei player.Draw() muss also lediglich abgefragt werden, welches Spritesheet am Ende animiert und gerendert werden soll. Das funktioniert in erster Linie deshalb, weil die Spritesheets für die Idle- und Walk-Animationen die exakt gleiche Aufteilung und die gleichen Maße haben.
+Bei player.Draw() muss also lediglich abgefragt werden, welches Spritesheet am Ende animiert und gerendert werden soll. Das funktioniert in erster Linie deshalb, weil die Spritesheets für die Idle- und Walk-Animationen die exakt gleiche Aufteilung und die gleichen Maße haben. (15.07.) [~2h]
+
+* Aus privaten Gründen habe ich die Position des Lead-Programmers übernommen. Zunächst habe ich den aktuellen Arbeitsstand der Programmierer des Teams erfragt, um mir ein besseres Bild der aktuellen Lage zu verschaffen. Daraufhin erfolgte ein Meeting mit dem Project Lead, in welchem noch ausstehende Arbeitspakete und das weitere Vorgehen besprochen wurde. Die erarbeiteten Arbeitspakete wurden von mir in GitHub-Issues verpackt, welche beispielsweise auch die wichtigsten Informationen und Anforderungen zum jeweiligen Paket enthalten. Außerdem erfolgten angesichts unseres derzeitigen Rückstands im Projekt Überlegungen, welche Features möglicherweise gestrichen werden müssen, um ein stimmiges und in sich abgeschlossenes Endprodukt zu erhalten. (25. und 26.07.) [~7h]
