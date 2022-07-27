@@ -5,7 +5,7 @@
 
 
 ### Lead Programmer
-* Sefer Tokdilli 
+* Maximilian Röck
 
 
 ### Artist
@@ -13,7 +13,7 @@
 
 
 ### Programmer
-* Maximilian Röck
+* Sefer Tokdilli 
 * Lena White 
 
 ***
