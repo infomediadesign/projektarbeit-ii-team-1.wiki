@@ -168,3 +168,11 @@ Bei player.Draw() muss also lediglich abgefragt werden, welches Spritesheet am E
 
 * Aus privaten Gründen habe ich die Position des Lead-Programmers übernommen. Zunächst habe ich den aktuellen Arbeitsstand der Programmierer des Teams erfragt, um mir ein besseres Bild der aktuellen Lage zu verschaffen. Daraufhin erfolgte ein Meeting mit dem Project Lead, in welchem noch ausstehende Arbeitspakete und das weitere Vorgehen besprochen wurde. Die erarbeiteten Arbeitspakete wurden von mir in GitHub-Issues verpackt, welche beispielsweise auch die wichtigsten Informationen und Anforderungen zum jeweiligen Paket enthalten. Außerdem erfolgten angesichts unseres derzeitigen Rückstands im Projekt Überlegungen, welche Features möglicherweise gestrichen werden müssen, um ein stimmiges und in sich abgeschlossenes Endprodukt zu erhalten. (25. und 26.07.) [~7h]
 * Die Arbeit am Battle-System wurde begonnen, erste Grafiken und Animationen wurden eingefügt. Außerdem kam die Idee für eine SceneManager-Klasse auf, die sämtliche Szenen verwaltet, Szenenübergänge koordiniert und über die die aktive Szene geupdatet und gerendert wird. Es wurde ein Meeting am 29.07. vereinbart, in dem ich unter Anderem diese Idee vorbringen werde. (27.07.) [~3h]
+* Idle-Animationen und Animationen für Spielerangriffe in der BattleScene sind in Arbeit. Dabei haben sich in erster Linie zwei Probleme ergeben: Zum Einen enthalten die Spritesheets für Angriffe je nach Angriff unterschiedlich viele Sprites, zum Anderen gibt es für jeden Angriff unterschiedliche Verzögerungen, mit denen der angegriffene NPC auf den Angriff des Spielers reagiert. Gelöst habe ich diese Probleme, indem ich für die Kampfanimationsspritesheets ein Struct definiert habe. Dieses enthält das eigentliche Spritesheet, die Anzahl der Sprites des Spritesheets und die Verzögerung in Frames, nach denen die Animation abgespielt wird. Dadurch können alle relevanten Daten eines Spritesheets einfach automatisch abgerufen werden.
+`struct CombatSheet
+{
+    Texture2D sheet; // The actual spritesheet
+    int spriteCount; // Indicates how may sprites are on a spritesheet
+    int delay;       // For attack-animations: Indicates how long the game will wait after starting an attack animation to play the reaction animation
+};`
+(28.07.) [~4h]
