@@ -176,3 +176,5 @@ Bei player.Draw() muss also lediglich abgefragt werden, welches Spritesheet am E
     int delay;       // For attack-animations: Indicates how long the game will wait after starting an attack animation to play the reaction animation
 };`
 (28.07.) [~4h]
+* Der Teil der Kampfanimationen, der zunächst für Testzwecke hardcoded war, wurde jetzt in seiner finalen Version implementiert. (29.07.) [~2h]
+* Die Arbeit am Kernsystem für Kämpfe wurde begonnen. Ein Zugsystem für Kämpfe wurde implementiert. Mit einem boolean-Attribut der BattleScene-Klasse wird überprüft, ob der Spieler oder der Gegner am Zug ist. UI zum Auswählen verschiedener Angriffe wurde noch nicht implementiert, weshalb ein Angriff des Spielers hardcoded ist. Das Verhalten des Gegners wurde bereits implementiert. Mithilfe des eigentlich für die Animationen erstellten bool animationPlaying-Attributs kann dann überprüft werden, wann die Angriffsanimation zu ende ist, was ggf. den Zug beendet. Für die Fertigstellung der Kampf-Kernsysteme müssen zunächst die Item-Klassen implementiert werden, die momentan von einem Teamkollegen in Angriff genommen werden. (31.07.) [~4h]
