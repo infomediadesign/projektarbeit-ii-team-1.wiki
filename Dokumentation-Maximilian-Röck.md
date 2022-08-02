@@ -178,3 +178,35 @@ Bei player.Draw() muss also lediglich abgefragt werden, welches Spritesheet am E
 (28.07.) [~4h]
 * Der Teil der Kampfanimationen, der zunächst für Testzwecke hardcoded war, wurde jetzt in seiner finalen Version implementiert. (29.07.) [~2h]
 * Die Arbeit am Kernsystem für Kämpfe wurde begonnen. Ein Zugsystem für Kämpfe wurde implementiert. Mit einem boolean-Attribut der BattleScene-Klasse wird überprüft, ob der Spieler oder der Gegner am Zug ist. UI zum Auswählen verschiedener Angriffe wurde noch nicht implementiert, weshalb ein Angriff des Spielers hardcoded ist. Das Verhalten des Gegners wurde bereits implementiert. Mithilfe des eigentlich für die Animationen erstellten bool animationPlaying-Attributs kann dann überprüft werden, wann die Angriffsanimation zu ende ist, was ggf. den Zug beendet. Für die Fertigstellung der Kampf-Kernsysteme müssen zunächst die Item-Klassen implementiert werden, die momentan von einem Teamkollegen in Angriff genommen werden. (31.07.) [~4h]
+
+### Juli Recap
+
+## August
+
+### Früher August
+
+**Code:**
+* Die Arbeit am Kampf-UI wurde begonnen. Funktionale Lebensbalken für Spieler und Gegner wurden implementiert. Wir haben 50 verschiedene Texturen für den Lebensbalken, welche alle möglichen Füllungsgrade widerspiegeln. Damit nicht in jedem Frame neue Texturen geladen werden müssen, habe ich eine UpdateHpBars()-Methode geschrieben, die nach jedem Angriff die HP-Balken beider Parteien aktualisiert. Beim Schreiben dieser Methode bin ich auf ein Problem gestoßen. Zunächst wird das prozentuale Leben beider Parteien ermittelt und durch mit 50 multipliziert, damit jedes Prozent einer der 50 Texturen zugewiesen werden kann. Für diese Zuweisung wollte ich mir allerdings zunächst einen switch(Prozentsatz)-Befehl verwenden, und dann für jede der 50 Texturen einen zugehörigen case implementieren. Beim Schreiben des dadurch extrem aufgeblähten Programms wurde mir allerdings wieder die Faustregel bewusst: Wenn man beim Programmieren das Bedürfnis hat, Code zu copy-pasten, schreibt man i.d.R. schlechten Code. Also verwarf ich diese Idee und implementierte das System auf folgende Weise:
+`float playerPercentage = this->player->currentHP / this->player->maxHP;
+    // Adjusts percentage: We have 50 different HP bar textures, so the percentage can't exceed 50
+    playerPercentage = playerPercentage * 50;
+
+    if (this->player->currentHP <= 0) {
+        this->playerHpBar = LoadTexture("assets/graphics/ui/combat/hp0.png");
+    }
+    else
+    {
+        std::string directoryString = "assets/graphics/ui/combat/hp";
+        std::string workingString = std::to_string((int) playerPercentage);
+
+        for (int i = 0; i < workingString.size(); i++) {
+            directoryString.push_back(workingString[i]);
+        }
+        directoryString.push_back('.');
+        directoryString.push_back('p');
+        directoryString.push_back('n');
+        directoryString.push_back('g');
+
+        this->playerHpBar = LoadTexture(directoryString.c_str());
+    }`
+Im Beispiel wird die Implementierung der HP-Leiste des Spielers gezeigt. Zunächst wird das prozentuale Leben des Spielers aus oben genannten Gründen ermittelt und mit 50 multipliziert. Hier wird ein float verwendet, um die Berechnungen möglichst genau zu halten. Danach folgt eine if-Verzweigung, die eine leere Leiste anzeigt, sobald sich das Leben des Spielers auf- oder unter Null befindet. Dies habe ich so implementiert, damit der darauf folgende Programmteil bei negativem Spielerleben nicht aufgerufen wird, da dies zu Fehlern führen würde. Der else-Teil des Programms ist der meiner Meinung nach interessanteste. Zunächst wird das Verzeichnis, in dem alle HP-Balken liegen, in einem String gespeichert und /hp wird an den Verzeichnisnamen angehängt. Dies hat folgenden Grund: Die Texturen für die Balken sind nach dem Schema "hp0.png"..."hp50.png" benannt, wobei hp0 einen leeren und hp50 einen vollen Balken abbilden. Im weiteren Verlauf des Programms kann der richtige Balken einfach auf folgende Weise geladen werden: In einem weiteren String wird der Prozentsatz als (als String) gespeichert. Dabei erfolgt ein Typecast zu int, was bedeutet, dass bspw. nicht der Wert 48,876, sondern nur 48 gespeichert wird, was die Berechnungen zwar etwas unsauber macht, aber mit der Namenskonvention der HP-Balken übereinstimmt. In der folgenden for-Schleife werden alle Zeichen des Strings, der den Prozentsatz speichert, in neue Zellen des Ordnerverzeichnisses gespeichert, worin mit dem obigen Beispiel nun "assets/graphics/ui/combat/hp48" steht. Um den Prozess zu komplettieren wird nun die Dateiendung ".png" angefügt. Zum Schluss wird mithilfe dieses directory-Strings die richtige Datei (im Beispiel: "assets/graphics/ui/combat/hp48.png") für die Textur des HP-Balkens des Spielers  geladen. Ich bin mir nicht sicher, ob dieser Code bad practice ist, aber er funktioniert und ist wesentlich schlanker als das, was ich zuerst vorhatte.
