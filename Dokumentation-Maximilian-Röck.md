@@ -181,7 +181,7 @@ Bei player.Draw() muss also lediglich abgefragt werden, welches Spritesheet am E
 
 ### Juli Recap
 
-Im Juli setzte ich meine Arbeit größtenteils auf ähnliche Weise wie im Juni fort, kurz: Relativ autonomes Arbeiten ohne viel Direction. Dies änderte sich allerdings, als mir gegen Ende Juli die Rolle und Verantwortung des Lead-Programmers auferlegt wurde. Dadurch, dass ich selbst die Zügel übernehmen musste, konnte ich so schnell wie sonst nie am Projekt arbeiten, weil ich für kleinere, aber dennoch kritische Entscheidungen nicht ständig mit dem Team Absprache halten musste. Aufgrund meines wesentlich gestiegenen Workloads durch die Lead-Position (und das Programmierung II Portfolio) musste ich Prioritäten setzen und meine Pflichten als Sound-Artist leider weiter vernächlässigen.
+Im Juli setzte ich meine Arbeit größtenteils auf ähnliche Weise wie im Juni fort, kurz: Relativ autonomes Arbeiten ohne viel Direction. Dies änderte sich allerdings, als mir gegen Ende Juli die Rolle und Verantwortung des Lead-Programmers auferlegt wurde. Dadurch, dass ich selbst die Zügel übernehmen musste, konnte ich so schnell wie sonst nie am Projekt arbeiten, weil ich für kleinere, aber dennoch kritische Entscheidungen nicht ständig mit dem Team Absprache halten musste. Aufgrund meines wesentlich gestiegenen Workloads durch die Lead-Position (und das Programmierung II Portfolio) war ich leider gezwungen, Prioritäten zu setzen und meine Pflichten als Sound-Artist weiter zu vernächlässigen.
 
 ## August
 
