@@ -84,5 +84,10 @@
 ### [8.4 Menüstrukturierung](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/8.-Development-Structure#84-men%C3%BCstrukturierung)
 ### [8.5 Tastenbelegung](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/8.-Development-Structure#85-tastenbelegung)
 ### [8.6 Game Werte Tabellen](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/8.-Development-Structure#86-game-werte-tabellen)
+## [9. Projektpläne](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/9.-Projektpläne)
+### [9.1 Definierte Ziele](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/9.-Projektpl%C3%A4ne#91-definierte-ziele)
+### [9.2 Terminplan](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/9.-Projektpl%C3%A4ne#92-terminplan)
+### [9.3 Projektteilzielplan](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/9.-Projektpl%C3%A4ne#93-projektteilzielplan)
+### [9.4 Projektstrukturplan](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/9.-Projektpl%C3%A4ne#94-projektstrukturplan)
 
 [zurück nach Oben](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki)
