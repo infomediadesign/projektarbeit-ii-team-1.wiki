@@ -85,4 +85,4 @@
 ### [8.5 Tastenbelegung](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/8.-Development-Structure#85-tastenbelegung)
 ### [8.6 Game Werte Tabellen](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/8.-Development-Structure#86-game-werte-tabellen)
 
-#### [zurück nach Oben](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki)
+[zurück nach Oben](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki)
