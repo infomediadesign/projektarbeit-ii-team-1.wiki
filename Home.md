@@ -67,6 +67,7 @@
 ### [6.2 Tutorial-Level](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/6.-Level-Design#62-tutorial-level)
 ### [6.3 Level-Floor 1](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/6.-Level-Design#63-floor-1)
 ### [6.4 Level-Rooftop](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/6.-Level-Design#64-rooftop)
+### [6.5 Gameplay Ansicht mit UI](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/6.-Level-Design#65-gameplay-ansicht-mit-ui)
 ## [7. Game Art](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/7.-Game-Art)
 ### [7.1 Art Style](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/7.-Game-Art#71-art-style)
 ### [7.2 Schrift](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/7.-Game-Art#72-schrift)
