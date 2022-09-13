@@ -1,18 +1,20 @@
+# [Game Design Dokument](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/Game-Design-Dokument)
+
 # Team Mitglieder und Rollen
 
-### Projekt Management
+## Projekt Management
 * Marko Lapadatovic
 
 
-### Lead Programmer
+## Lead Programmer
 * Maximilian Röck
 
 
-### Artist
+## Artist
 * Leah Berner
 
 
-### Programmer
+## Programmer
 * Sefer Tokdilli 
 * Lena White 
 
@@ -31,9 +33,5 @@
 ## SCRUM Meeting Dev
 * Montag (nach allgemeinem Team-Meeting; nach Bedarf)
 * Freitag
-
-***
-
-
 
 [zurück nach Oben](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki)
