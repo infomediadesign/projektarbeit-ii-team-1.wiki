@@ -34,4 +34,4 @@
 * Montag (nach allgemeinem Team-Meeting; nach Bedarf)
 * Freitag
 
-[zurück nach Oben](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki)
+[zurück zum Anfang](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki)
