@@ -52,3 +52,7 @@
 ### [9.2 Terminplan](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/9.-Projektpl%C3%A4ne#92-terminplan)
 ### [9.3 Projektteilzielplan](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/9.-Projektpl%C3%A4ne#93-projektteilzielplan)
 ### [9.4 Projektstrukturplan](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/9.-Projektpl%C3%A4ne#94-projektstrukturplan)
+
+[zurück zum Anfang](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/Game-Design-Dokument)
+
+[zurück zu Home](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki)
