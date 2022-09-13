@@ -1,5 +1,3 @@
-# Game Design Dokument
-
 ## [1. Ideenfindung](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/1.-Ideenfindung)
 ### [1.1 Selektierte Ideen nach Brainstorming](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/1.-Ideenfindung#11-selektierte-ideen-nach-brainstorming)
 ### [1.2 Weiterentwickelte Ideen für das Cyberpunk Setting](https://github.com/infomediadesign/projektarbeit-ii-team-1/wiki/1.-Ideenfindung#12-weiterentwickelte-ideen-für-das-cyberpunk-setting)
